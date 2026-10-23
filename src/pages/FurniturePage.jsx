@@ -222,14 +222,12 @@ export default function FurniturePage() {
             ...items.map((it, idx) => {
                 const meta = parseFurniture(it.description);
                 return {
-                    '@type': 'Product',
+                    '@type': 'ImageObject',
                     position: CATEGORIES.length + idx + 1,
                     name: meta.name || `Furniture piece ${idx + 1}`,
-                    description: meta.design || meta.raw || undefined,
-                    material: meta.material || undefined,
-                    image: it.src,
-                    brand: { '@type': 'Brand', name: 'Slate Concepts' },
-                    category: 'Bespoke Furniture',
+                    description: [meta.design || meta.raw, meta.material && `Material: ${meta.material}`].filter(Boolean).join(' ') || undefined,
+                    contentUrl: new URL(it.src, SITE_URL).href,
+                    creator: { '@id': ORG_ID },
                 };
             }),
         ],

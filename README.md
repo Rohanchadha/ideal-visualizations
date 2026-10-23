@@ -15,6 +15,10 @@ npx vite preview --host 127.0.0.1 --port 4177
 
 The render step reuses the React pages and SEO metadata, checks headings/canonicals/JSON-LD, excludes drafts, and generates the deployed sitemap from the same inventory. Unknown modification dates are omitted rather than set to the build date. React hydrates the initial content; development still uses the SPA server. Vercel uses clean HTML URLs and its native custom 404, not a catch-all homepage rewrite. Check redirects, 404 status codes and representative initial HTML on a preview deployment before publishing. Vite preview does not emulate Vercel redirects or serverless APIs.
 
+### Furniture structured data
+
+The furniture portfolio uses `CollectionPage` with `ImageObject` entries for design images, not `Product` entries. It is a collection showcase, not a single-product offer or review page. Do not add invented prices or ratings to satisfy product rich-result requirements. After deploying this correction, test `/furniture` in Google's Rich Results Test, then use Search Console URL Inspection to request indexing and the Product snippets report's **Validate fix** action. The product warning should clear after Google recrawls and processes the change; this does not guarantee indexing or rankings.
+
 ## Search Measurement Handoff
 
 Account baselines and production verification are pending owner access; build success does not establish indexing, rankings or delivered leads.

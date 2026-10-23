@@ -41,6 +41,35 @@ test('sitemap contains exactly the published canonical inventory, without invent
     assert.ok(!paths.includes('/blog/3d-rendering-cost'));
 });
 
+test('furniture portfolio uses image markup rather than product rich-result markup', async () => {
+    const result = await renderer.render('/furniture');
+    const { GALLERY_IMAGES } = await server.ssrLoadModule('/src/config/galleryManifest.js');
+    const items = GALLERY_IMAGES.filter(item => item.theme === 'Furniture');
+    const built = load(await readFile('dist/furniture.html', 'utf8'));
+    const builtSchema = JSON.parse(built('#seo-jsonld-page').text());
+
+    assert.deepEqual(builtSchema, JSON.parse(JSON.stringify(result.metadata.jsonLd)));
+    assert.equal(builtSchema['@type'], 'CollectionPage');
+    assert.equal(builtSchema.url, 'https://slateconcepts.com/furniture');
+    const images = builtSchema.hasPart.filter(item => item['@type'] === 'ImageObject');
+    assert.equal(images.length, items.length);
+    for (const [index, image] of images.entries()) {
+        assert.ok(image.name);
+        assert.equal(image.contentUrl, new URL(items[index].src, 'https://slateconcepts.com').href);
+        assert.deepEqual(image.creator, { '@id': 'https://slateconcepts.com/#org' });
+    }
+
+    function assertNoProducts(value) {
+        if (!value || typeof value !== 'object') return;
+        const types = [value['@type']].flat();
+        assert.ok(!types.includes('Product') && !types.includes('ProductGroup'), 'Portfolio must not declare products');
+        for (const child of Object.values(value)) assertNoProducts(child);
+    }
+    built('script[type="application/ld+json"]').each((index, element) => {
+        assertNoProducts(JSON.parse(built(element).text()));
+    });
+});
+
 test('deployment uses native static routing and keeps permanent aliases', async () => {
     const config = JSON.parse(await readFile('vercel.json', 'utf8'));
     assert.equal(config.cleanUrls, true);

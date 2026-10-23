@@ -66,7 +66,7 @@ export default function Hero() {
                         <span className="block text-[#F5F5F4] mt-1 font-serif italic font-normal">in Amritsar.</span>
                     </h1>
                     <p className="hero-text text-base md:text-lg text-white/90 leading-[1.65] max-w-lg mb-8 [text-shadow:0_1px_8px_rgba(0,0,0,0.6)]">
-                        Turnkey construction, renovation and interiors, from the first plan to handover. Based in Amritsar, also serving homeowners in Ludhiana.
+                        Turnkey construction, renovation and interiors, from the first plan to handover. Based in Amritsar, also serving homeowners in Ludhiana &amp; Jalandhar.
                     </p>
                     <div className="hero-text flex flex-col sm:flex-row gap-3 sm:gap-4 items-stretch sm:items-center">
                         <button
