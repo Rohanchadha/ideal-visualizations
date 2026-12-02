@@ -6,6 +6,7 @@ export const meta = {
     title: 'What Files to Send a 3D Rendering Studio: A CAD Prep Checklist',
     description: 'Exactly what files, references and information to send your 3D rendering studio to get a fast, accurate quote and a smooth project. With downloadable checklist.',
     date: '2026-03-12',
+    draft: true,
     readingTime: 8,
     category: 'Process',
     keyword: 'files for 3d rendering',

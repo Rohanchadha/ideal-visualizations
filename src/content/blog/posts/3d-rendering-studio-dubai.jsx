@@ -6,6 +6,7 @@ export const meta = {
     title: 'Hiring a 3D Rendering Studio from Dubai/UAE: What to Expect',
     description: 'A practical guide for Dubai and UAE architects, designers and developers hiring a 3D rendering studio — local options, international remote studios, cost and workflow.',
     date: '2026-05-14',
+    draft: true,
     readingTime: 9,
     category: 'For Developers',
     keyword: '3d rendering studio dubai',

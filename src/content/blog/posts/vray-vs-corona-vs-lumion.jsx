@@ -6,6 +6,7 @@ export const meta = {
     title: 'V-Ray vs Corona vs Lumion vs Unreal Engine: A Studio\'s Honest Comparison',
     description: 'A working architectural visualization studio compares V-Ray, Corona, Lumion and Unreal Engine — strengths, weaknesses, when we use which.',
     date: '2026-03-19',
+    draft: true,
     readingTime: 13,
     category: 'Tools',
     keyword: 'v-ray vs corona vs lumion',

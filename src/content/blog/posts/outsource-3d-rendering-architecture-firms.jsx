@@ -6,6 +6,7 @@ export const meta = {
     title: 'Why Architecture Firms Outsource 3D Rendering (And How to Choose a Partner)',
     description: 'Why most architecture firms outsource 3D rendering, the in-house vs freelancer vs studio trade-off, what to look for in a partner, and red flags to avoid.',
     date: '2026-02-05',
+    draft: true,
     readingTime: 12,
     category: 'For Architects',
     keyword: 'outsource 3d rendering',

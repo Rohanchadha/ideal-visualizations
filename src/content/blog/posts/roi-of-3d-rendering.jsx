@@ -6,6 +6,7 @@ export const meta = {
     title: 'The ROI of Architectural Visualization: Why 3D Rendering Pays for Itself',
     description: 'A working ROI framework for architectural 3D rendering — the cost of not rendering, the revenue impact, and a calculator for your project.',
     date: '2026-04-30',
+    draft: true,
     readingTime: 10,
     category: 'For Developers',
     keyword: 'roi of 3d rendering',

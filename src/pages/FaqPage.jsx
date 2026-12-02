@@ -22,6 +22,7 @@ const FAQS = [
     { q: 'Where are you based?', a: 'Our studio is based on Taylor Road in Amritsar. Contact us to arrange a consultation. Meetings, site visits and execution availability outside Amritsar are confirmed per project; visualization is delivered remotely worldwide.' },
     { q: 'Do I need drawings before discussing my home?', a: 'No. Start with your location, approximate plot or built-up area, requirements, investment range and preferred start date. We discuss what planning or design work is needed before agreeing the scope.' },
     { q: 'What is the difference between design-only and turnkey?', a: 'For design-only work, drawings, specifications, visualization, revisions and any site support are defined in the proposal; you appoint the execution team. Turnkey includes design and execution within an agreed scope, with responsibilities, specifications, milestones and exclusions recorded before appointment.' },
+    { q: 'How much does it cost to build a house in Amritsar?', a: 'As a planning range, construction usually costs about ₹1,500–3,000 per sq ft of covered area, excluding land: roughly ₹1,500–1,750 for a basic finish, ₹1,800–2,200 for a standard finish and ₹2,300–3,000 for a premium finish. Approvals, design, boundary wall, water tanks, connections and a contingency typically add another 10–30%. We confirm a plot-specific estimate after reviewing your site and requirements.' },
 ];
 
 export default function FaqPage() {

@@ -6,6 +6,7 @@ export const meta = {
     title: '5 Red Flags When Hiring a 3D Rendering Studio (And How to Vet One)',
     description: 'How to vet a 3D rendering studio before you commit — the red flags to avoid, the questions to ask, and the test render that separates good studios from bad.',
     date: '2026-04-09',
+    draft: true,
     readingTime: 8,
     category: 'For Architects',
     keyword: 'how to hire 3d rendering studio',

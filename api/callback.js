@@ -63,7 +63,7 @@ function notificationHtml(lead) {
                 <table style="width:100%;border-collapse:collapse;font-size:14px;">
                     ${row('Name', lead.name)}
                     ${row('Phone', lead.phone)}
-                    ${row('Email', lead.email)}
+                    ${row('Email', lead.email || 'Not provided')}
                     ${row('Country', lead.country)}
                     ${row('City', lead.city)}
                     ${row('Service', lead.service)}
@@ -76,7 +76,7 @@ function notificationHtml(lead) {
                 </table>
                 <div style="margin-top:24px;padding-top:20px;border-top:1px solid #eaeaea;">
                     <a href="https://wa.me/${(lead.phone || '').replace(/[^\d]/g, '')}" style="display:inline-block;background:#25D366;color:#fff;text-decoration:none;padding:12px 20px;border-radius:12px;font-weight:600;font-size:14px;margin-right:8px;">WhatsApp ${escapeHtml(lead.name.split(' ')[0])}</a>
-                    <a href="mailto:${escapeHtml(lead.email)}" style="display:inline-block;background:#111;color:#fff;text-decoration:none;padding:12px 20px;border-radius:12px;font-weight:600;font-size:14px;">Reply by Email</a>
+                    ${lead.email ? `<a href="mailto:${escapeHtml(lead.email)}" style="display:inline-block;background:#111;color:#fff;text-decoration:none;padding:12px 20px;border-radius:12px;font-weight:600;font-size:14px;">Reply by Email</a>` : ''}
                 </div>
             </div>
             <p style="text-align:center;color:#71717a;font-size:12px;margin:20px 0 0 0;">Sent automatically by slateconcepts.com · Reply to this email and it will go directly to the lead.</p>
@@ -149,6 +149,8 @@ export default async function handler(req, res) {
         message: clean(body.message, 2000),
         source: clean(body.source, 60),     // e.g. "Meta Ads", "Google Ads", captured client-side from UTM/fbclid/gclid
         campaign: clean(body.campaign, 160), // utm_campaign, if present
+        // "calculator" leads come from the construction cost calculator, which asks only for name + phone.
+        leadType: clean(body.leadType, 40) === 'calculator' ? 'calculator' : 'callback',
         submittedAt: new Date().toISOString().replace('T', ' ').slice(0, 19) + ' UTC',
         ip,
     };
@@ -160,7 +162,8 @@ export default async function handler(req, res) {
     if (!lead.city) errors.push('city');
     if (!lead.service) errors.push('service');
     if (!/^[+\d][\d\s-]{5,}$/.test(lead.phone)) errors.push('phone');
-    if (!isEmail(lead.email)) errors.push('email');
+    const emailOptional = lead.leadType === 'calculator' && !lead.email;
+    if (!emailOptional && !isEmail(lead.email)) errors.push('email');
     if (errors.length) {
         return res.status(400).json({ ok: false, error: 'Validation failed', fields: errors });
     }
@@ -185,24 +188,29 @@ export default async function handler(req, res) {
             from: SMTP_FROM,
             to: LEADS_TO.split(',').map(s => s.trim()),
             cc: LEADS_CC ? LEADS_CC.split(',').map(s => s.trim()) : undefined,
-            replyTo: `${lead.name} <${lead.email}>`,
-            subject: `New callback — ${lead.name} · ${lead.service}`,
+            replyTo: lead.email ? `${lead.name} <${lead.email}>` : undefined,
+            subject: lead.leadType === 'calculator'
+                ? `New cost calculator lead — ${lead.name} · ${lead.phone}`
+                : `New callback — ${lead.name} · ${lead.service}`,
             html: notificationHtml(lead),
-            text: `New Callback Request\n\nName: ${lead.name}\nPhone: ${lead.phone}\nEmail: ${lead.email}\nCountry: ${lead.country}\nCity: ${lead.city}\nService: ${lead.service}\nApprox. area: ${lead.area || 'Not provided'}\nInvestment range: ${lead.budget || 'Not provided'}\nPreferred start: ${lead.startDate || 'Not provided'}\nMessage: ${lead.message || '—'}\nSubmitted: ${lead.submittedAt}\nIP: ${lead.ip}`,
+            text: `New Callback Request\n\nName: ${lead.name}\nPhone: ${lead.phone}\nEmail: ${lead.email || 'Not provided'}\nCountry: ${lead.country}\nCity: ${lead.city}\nService: ${lead.service}\nApprox. area: ${lead.area || 'Not provided'}\nInvestment range: ${lead.budget || 'Not provided'}\nPreferred start: ${lead.startDate || 'Not provided'}\nMessage: ${lead.message || '—'}\nSubmitted: ${lead.submittedAt}\nIP: ${lead.ip}`,
         });
 
         // 2) Auto-response to lead (best-effort — don't fail the whole request if this errors)
-        try {
-            await transporter.sendMail({
-                from: SMTP_FROM,
-                to: lead.email,
-                replyTo: LEADS_TO.split(',')[0].trim(),
-                subject: `We've received your enquiry, ${lead.name.split(' ')[0]} — Slate Concept Studios`,
-                html: autoResponseHtml(lead),
-                text: `Hi ${lead.name.split(' ')[0]},\n\nThanks for reaching out to Slate Concept Studios. We've received your enquiry about ${lead.service} and one of us will personally call you back at ${lead.phone} within one business day.\n\nIf anything is time-sensitive, message us on WhatsApp: https://wa.me/919646724313\n\n— Slate Concept Studios\nAmritsar, India · +91 96467 24313`,
-            });
-        } catch (autoErr) {
-            console.error('Auto-response failed (notification still sent):', autoErr.message);
+        // Calculator leads may leave email blank; only reply when we have an address.
+        if (lead.email) {
+            try {
+                await transporter.sendMail({
+                    from: SMTP_FROM,
+                    to: lead.email,
+                    replyTo: LEADS_TO.split(',')[0].trim(),
+                    subject: `We've received your enquiry, ${lead.name.split(' ')[0]} — Slate Concept Studios`,
+                    html: autoResponseHtml(lead),
+                    text: `Hi ${lead.name.split(' ')[0]},\n\nThanks for reaching out to Slate Concept Studios. We've received your enquiry about ${lead.service} and one of us will personally call you back at ${lead.phone} within one business day.\n\nIf anything is time-sensitive, message us on WhatsApp: https://wa.me/919646724313\n\n— Slate Concept Studios\nAmritsar, India · +91 96467 24313`,
+                });
+            } catch (autoErr) {
+                console.error('Auto-response failed (notification still sent):', autoErr.message);
+            }
         }
 
         // 3) Append to the unified Leads Google Sheet (best-effort — don't

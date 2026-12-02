@@ -75,6 +75,7 @@ export const LOCATIONS = [
         availability: 'Open every day, 10 AM to 7:30 PM IST. Walk-ins are welcome; appointments are preferred. Contact us to discuss studio consultations and site visits for your project.',
         pricingNote: 'Local pricing for Amritsar clients. Turnkey construction quoted after a free site visit.',
         showMap: true,
+        relatedBlog: ['house-construction-cost-per-sq-ft-amritsar'],
     },
     {
         slug: 'toronto',

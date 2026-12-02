@@ -6,6 +6,7 @@ export const meta = {
     title: 'What Is Architectural Visualization? A Complete 2026 Guide',
     description: 'Architectural visualization explained: definition, types (renders, walkthroughs, 360°, VR), software, who uses it, and how to choose a studio.',
     date: '2026-01-15',
+    draft: true,
     readingTime: 10,
     category: 'Guides',
     keyword: 'what is architectural visualization',

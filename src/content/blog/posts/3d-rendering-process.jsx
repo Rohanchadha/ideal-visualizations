@@ -6,6 +6,7 @@ export const meta = {
     title: 'Our 3D Rendering Process: From CAD File to Final Delivery in 7 Steps',
     description: 'A behind-the-scenes look at the seven-step 3D rendering process we use on every project — brief, modeling, materials, lighting, rendering, post-production, delivery.',
     date: '2026-04-02',
+    draft: true,
     readingTime: 9,
     category: 'Process',
     keyword: '3d rendering process',

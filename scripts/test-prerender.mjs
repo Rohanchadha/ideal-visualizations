@@ -3,14 +3,90 @@ import { readFile } from 'node:fs/promises';
 import { before, after, test } from 'node:test';
 import { createServer } from 'vite';
 import { load } from 'cheerio';
+import React from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import { MemoryRouter } from 'react-router-dom';
 
 let server;
 let renderer;
+const hiddenThreeDPosts = [
+    'in-house-vs-outsource-rendering',
+    'walkthrough-vs-360-tour',
+    '3d-rendering-process',
+    '3d-rendering-for-interior-designers',
+    'outsource-3d-rendering-india-usa-canada',
+    'roi-of-3d-rendering',
+    'hiring-3d-rendering-studio',
+    'outsource-3d-rendering-architecture-firms',
+    '3d-rendering-turnaround-time',
+    'vray-vs-corona-vs-lumion',
+    '3d-rendering-studio-dubai',
+    'exterior-vs-interior-rendering',
+    'files-for-3d-rendering',
+    'what-is-architectural-visualization',
+    '3d-rendering-real-estate-presales',
+    'types-of-3d-rendering',
+];
 before(async () => {
     server = await createServer({ server: { middlewareMode: true }, appType: 'custom' });
     renderer = await server.ssrLoadModule('/scripts/render-page.jsx');
 });
 after(async () => { await server?.close(); });
+
+async function renderConstructionPost() {
+    const post = await server.ssrLoadModule('/src/content/blog/posts/house-construction-cost-per-sq-ft-amritsar.jsx');
+    const html = renderToStaticMarkup(React.createElement(MemoryRouter, null, React.createElement(post.default)));
+    return { document: load(html), meta: post.meta };
+}
+
+test('construction calculator defaults to gaj without changing the plot estimate', async () => {
+    const { document } = await renderConstructionPost();
+    const { PLOT_UNITS, estimateCoveredAreaSqft } = await server.ssrLoadModule('/src/content/blog/amritsarConstructionRates.js');
+    const selected = document('select[aria-label="Plot size unit"] option[selected]');
+    const plotSize = Number(document('input[type="number"]').first().val());
+    const units = Object.fromEntries(PLOT_UNITS.map((unit) => [unit.id, unit.sqft]));
+
+    assert.equal(selected.val(), 'sqyd');
+    assert.match(selected.text(), /^gaj\b/);
+    assert.equal(plotSize * units.sqyd, 10 * units.marla);
+    assert.equal(Number(document('input[type="number"]').last().val()), 3630);
+    for (const [unit, value] of [['sqyd', 302.5], ['marla', 10], ['kanal', 0.5], ['sqft', 2722.5]]) {
+        assert.equal(estimateCoveredAreaSqft(value * units[unit], 2), 3630, unit);
+    }
+});
+
+test('construction post FAQs start collapsed and match their structured data', async () => {
+    const { document, meta } = await renderConstructionPost();
+    const items = document('section[aria-labelledby="construction-cost-faq"] details');
+
+    assert.equal(items.length, meta.faq.length);
+    items.each((index, element) => {
+        const item = document(element);
+        assert.equal(item.attr('open'), undefined);
+        assert.equal(item.children('summary').children('span').first().text(), meta.faq[index].q);
+        assert.ok(item.children('div').first().text().startsWith(meta.faq[index].a));
+        if (meta.faq[index].sources) {
+            assert.deepEqual(
+                item.children('div').find('a').map((_, link) => document(link).attr('href')).get(),
+                meta.faq[index].sources.map((source) => source.url),
+            );
+        }
+    });
+    assert.equal(document('h2').filter((_, heading) => document(heading).text().includes('How we got these numbers')).length, 0);
+});
+
+test('3D-only posts without Amritsar are hidden as drafts', async () => {
+    const { POSTS } = await server.ssrLoadModule('/src/content/blog/index.js');
+    const postsBySlug = Object.fromEntries(POSTS.map((post) => [post.slug, post]));
+
+    for (const slug of hiddenThreeDPosts) {
+        assert.equal(postsBySlug[slug]?.draft, true, slug);
+        assert.ok(!renderer.publishedPaths.includes(`/blog/${slug}`), slug);
+        const result = await renderer.render(`/blog/${slug}`);
+        assert.equal(result.metadata.noIndex, true, slug);
+        assert.equal(load(result.html)('h1').text().trim(), 'Page not found', slug);
+    }
+});
 
 test('every published page has complete initial HTML and matching metadata', async () => {
     for (const pathname of renderer.publishedPaths) {
@@ -28,7 +104,9 @@ test('every published page has complete initial HTML and matching metadata', asy
         assert.equal(document('#root template, #root [hidden]').length, 0, pathname);
         document('script[type="application/ld+json"]').each((index, element) => {
             const data = JSON.parse(document(element).text());
-            if (data['@type'] === 'Article' && data.image) assert.match(data.image, /^https:\/\/[^ ]+$/);
+            for (const node of data['@graph'] || [data]) {
+                if (node['@type'] === 'Article' && node.image) assert.match(node.image, /^https:\/\/[^ ]+$/);
+            }
         });
     }
 });
@@ -39,6 +117,7 @@ test('sitemap contains exactly the published canonical inventory, without invent
     assert.deepEqual(paths.sort(), [...renderer.publishedPaths].sort());
     assert.equal(sitemap('lastmod').length, 0);
     assert.ok(!paths.includes('/blog/3d-rendering-cost'));
+    for (const slug of hiddenThreeDPosts) assert.ok(!paths.includes(`/blog/${slug}`), slug);
 });
 
 test('furniture portfolio uses image markup rather than product rich-result markup', async () => {

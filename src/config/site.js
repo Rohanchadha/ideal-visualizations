@@ -20,7 +20,7 @@ export const CONTACT = {
 export const WHATSAPP_PROJECT_BRIEF = [
     "Hi Slate Concepts! I'd like to discuss a project.",
     'City:',
-    'Approximate plot / built-up area (with units):',
+    'Approximate plot size (e.g. gaj) or built-up area (e.g. sq ft):',
     'Service needed (architecture, interiors, turnkey or visualization):',
     'Expected investment range:',
     'Preferred start date:',

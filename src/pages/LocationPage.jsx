@@ -7,6 +7,7 @@ import CtaBlock from '../components/CtaBlock';
 import GalleryGrid from '../components/GalleryGrid';
 import { LOCATION_BY_SLUG } from '../content/locations';
 import { SERVICES } from '../content/services';
+import { POST_BY_SLUG } from '../content/blog';
 import { isPreviewMode, onlyPublished } from '../config/visibility';
 import { SITE_URL, ORG_ID } from '../config/seo';
 import { imagesForLocation } from '../config/galleryHelpers';
@@ -20,6 +21,7 @@ export default function LocationPage() {
 
     const locImages = imagesForLocation(loc.slug, 6);
     const localStudio = loc.slug === 'amritsar';
+    const relatedPosts = (loc.relatedBlog || []).map((s) => POST_BY_SLUG[s]).filter((p) => p && !p.draft);
     const visibleServices = onlyPublished(SERVICES).filter((service) => localStudio || service.category === '3D Visualization');
 
     const breadcrumb = [
@@ -81,6 +83,19 @@ export default function LocationPage() {
                             </Link>
                         </div>
                         <GalleryGrid items={locImages} variant="image" />
+                    </div>
+                )}
+
+                {relatedPosts.length > 0 && (
+                    <div className="max-w-5xl mx-auto pb-16">
+                        <h2 className="text-2xl md:text-3xl font-bold text-[#52525B] mb-4 tracking-tight">Guides for {loc.city} homeowners</h2>
+                        <ul className="space-y-2">
+                            {relatedPosts.map((p) => (
+                                <li key={p.slug}>
+                                    <Link to={`/blog/${p.slug}`} className="text-[#F97316] hover:underline font-medium">{p.title} →</Link>
+                                </li>
+                            ))}
+                        </ul>
                     </div>
                 )}
 

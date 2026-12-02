@@ -6,6 +6,7 @@ export const meta = {
     title: '10 Types of 3D Renders Every Real Estate Developer Should Know',
     description: 'A field guide to the 10 types of 3D renders used in real estate and architecture: exterior, interior, walkthrough, 360°, master plan, sections and more.',
     date: '2026-05-07',
+    draft: true,
     readingTime: 10,
     category: 'Guides',
     keyword: 'types of 3d rendering',

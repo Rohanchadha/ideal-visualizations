@@ -6,6 +6,7 @@ export const meta = {
     title: 'How Interior Designers Use 3D Renders to Close More Clients',
     description: 'How working interior designers use photoreal 3D renders to close approvals faster, justify their fee and reduce expensive change orders during execution.',
     date: '2026-04-16',
+    draft: true,
     readingTime: 9,
     category: 'For Designers',
     keyword: '3d rendering for interior designers',

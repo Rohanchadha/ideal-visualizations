@@ -6,6 +6,7 @@ export const meta = {
     title: 'How 3D Renders Accelerate Pre-Sales for Real Estate Developers',
     description: 'How photoreal 3D renders, walkthroughs and 360° tours close the conviction gap on off-plan real-estate launches and accelerate pre-sales bookings.',
     date: '2026-03-26',
+    draft: true,
     readingTime: 11,
     category: 'For Developers',
     keyword: '3d rendering for real estate',

@@ -6,6 +6,7 @@ export const meta = {
     title: 'In-House vs Outsourced 3D Rendering: A Cost-Benefit Analysis',
     description: 'The true cost of in-house rendering vs outsourcing to a dedicated studio: salary, software, hardware, capacity, quality control. With numbers.',
     date: '2026-02-26',
+    draft: true,
     readingTime: 9,
     category: 'For Architects',
     keyword: 'in-house vs outsource rendering',

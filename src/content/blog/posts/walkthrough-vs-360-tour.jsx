@@ -6,6 +6,7 @@ export const meta = {
     title: '3D Walkthrough vs 360° Virtual Tour: Which Does Your Project Need?',
     description: 'Cinematic 3D walkthrough vs interactive 360° virtual tour: the differences, costs, production time and when each one wins.',
     date: '2026-02-12',
+    draft: true,
     readingTime: 8,
     category: 'Guides',
     keyword: 'walkthrough vs virtual tour',

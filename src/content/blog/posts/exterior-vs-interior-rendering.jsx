@@ -6,6 +6,7 @@ export const meta = {
     title: 'Exterior vs Interior 3D Rendering: Differences, Uses & Costs',
     description: 'Exterior and interior 3D rendering compared: definitions, use cases, deliverables, turnaround and cost — and when you need both.',
     date: '2026-01-29',
+    draft: true,
     readingTime: 8,
     category: 'Guides',
     keyword: 'exterior vs interior rendering',

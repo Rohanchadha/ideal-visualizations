@@ -263,7 +263,7 @@ export default function CallbackForm({ open, onClose }) {
                                             value={form.area}
                                             onChange={(e) => update('area', e.target.value)}
                                             maxLength={MAX_QUALIFIER}
-                                            placeholder="e.g. 2,000 sq ft built-up"
+                                            placeholder="e.g. 200 gaj plot"
                                             className={inputCls(false)}
                                         />
                                     </Field>

@@ -6,6 +6,7 @@ export const meta = {
     title: 'Working with an Indian 3D Rendering Studio from the US & Canada',
     description: 'A practical guide for US and Canadian architects and developers outsourcing 3D rendering to India — time zones, communication, payment, IP and quality.',
     date: '2026-05-21',
+    draft: true,
     readingTime: 10,
     category: 'For Architects',
     keyword: 'outsource 3d rendering india to usa canada',

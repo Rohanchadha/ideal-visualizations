@@ -22,8 +22,7 @@ export default function BlogPost() {
         { name: post.title, path: `/blog/${post.slug}` },
     ];
 
-    const jsonLd = {
-        '@context': 'https://schema.org',
+    const article = {
         '@type': 'Article',
         headline: post.title,
         description: post.description,
@@ -37,6 +36,22 @@ export default function BlogPost() {
         articleSection: post.category,
         keywords: post.keyword,
     };
+    // Posts can export `faq` ({ q, a } with plain-text answers) and render the
+    // same array on the page, so the FAQPage schema always matches visible copy.
+    const graph = [article];
+    if (post.faq?.length) {
+        graph.push({
+            '@type': 'FAQPage',
+            mainEntity: post.faq.map((f) => ({
+                '@type': 'Question',
+                name: f.q,
+                acceptedAnswer: { '@type': 'Answer', text: f.a },
+            })),
+        });
+    }
+    const jsonLd = graph.length === 1
+        ? { '@context': 'https://schema.org', ...article }
+        : { '@context': 'https://schema.org', '@graph': graph };
 
     // 3 most recent other posts (published only)
     const others = onlyPublished(POSTS_BY_DATE).filter((p) => p.slug !== post.slug).slice(0, 3);
@@ -44,7 +59,7 @@ export default function BlogPost() {
     return (
         <>
             <Seo
-                title={post.title}
+                title={post.seoTitle || post.title}
                 description={post.description}
                 path={`/blog/${post.slug}`}
                 image={post.image}

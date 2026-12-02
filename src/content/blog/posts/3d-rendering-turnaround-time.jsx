@@ -6,6 +6,7 @@ export const meta = {
     title: 'How Long Does a 3D Render Take? Turnaround Time Benchmarks',
     description: 'Real turnaround benchmarks for architectural 3D renders, walkthroughs and 360° tours — standard and rush — and how to shorten timelines on your project.',
     date: '2026-02-19',
+    draft: true,
     readingTime: 7,
     category: 'Process',
     keyword: '3d rendering turnaround time',
