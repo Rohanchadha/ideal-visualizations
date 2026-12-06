@@ -1,3 +1,4 @@
+/* global process */
 // Generates public/sitemap.xml from content modules. Run via npm prebuild.
 // We re-import the data modules directly. They are pure JS / JSX-meta-only
 // for blog posts so we read filenames as a fallback.
@@ -5,10 +6,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import url from 'node:url';
+import { istDate, isScheduled } from '../src/config/publishDate.js';
 
 const __dirname = path.dirname(url.fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
 const SITE_URL = 'https://slateconcepts.com';
+const PUBLISH_CUTOFF = process.env.VITE_PUBLISH_DATE || istDate();
 
 // Static read of slug arrays from the data modules via dynamic import.
 async function load() {
@@ -31,11 +34,14 @@ function readBlogMeta(slug) {
     const file = path.join(root, 'src/content/blog/posts', `${slug}.jsx`);
     const txt = fs.readFileSync(file, 'utf8');
     const dateM = txt.match(/date:\s*'([^']+)'/);
+    const updatedM = txt.match(/updated:\s*'([^']+)'/);
     const draftM = txt.match(/draft:\s*(true|false)/);
+    const date = dateM ? dateM[1] : istDate();
     return {
         slug,
-        date: dateM ? dateM[1] : new Date().toISOString().slice(0, 10),
-        draft: draftM ? draftM[1] === 'true' : false,
+        date,
+        lastmod: updatedM && updatedM[1] > date ? updatedM[1] : date,
+        draft: (draftM ? draftM[1] === 'true' : false) || isScheduled(date, PUBLISH_CUTOFF),
     };
 }
 
@@ -66,7 +72,7 @@ async function main() {
     published(services.SERVICES).forEach((s) => urls.push(urlEntry(`/services/${s.slug}`, today, 'monthly', 0.85)));
     published(industries.INDUSTRIES).forEach((i) => urls.push(urlEntry(`/industries/${i.slug}`, today, 'monthly', 0.8)));
     published(locations.LOCATIONS).forEach((l) => urls.push(urlEntry(`/locations/${l.slug}`, today, 'monthly', 0.75)));
-    blog.forEach((b) => urls.push(urlEntry(`/blog/${b.slug}`, b.date, 'monthly', 0.65)));
+    blog.forEach((b) => urls.push(urlEntry(`/blog/${b.slug}`, b.lastmod, 'monthly', 0.65)));
 
     const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`;
 

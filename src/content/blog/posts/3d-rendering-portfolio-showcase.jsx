@@ -6,6 +6,13 @@ export const meta = {
     slug: '3d-rendering-portfolio-showcase',
     title: 'Recent Work: Real 3D Rendering Projects from Amritsar to Ottawa',
     description: 'A walk through real client projects we have rendered for architects, interior designers and homeowners — across Amritsar, Pathankot, Mohali, Delhi, Batala and Ottawa.',
+    keyPoints: [
+        'Eight recent projects across India and Canada show the range, from exterior and interior renders to walkthroughs and elevation design.',
+        'Ideal Home Designers in Amritsar is the largest ongoing partnership, with 45 assets across exterior, interior, plan and construction phases.',
+        'Concept Designs in Ottawa was a fully remote engagement for a classical villa, coordinated across timezones from Amritsar.',
+        'An Amritsar homeowner used interior renders to lock material and palette decisions before site work began.',
+        'The full gallery holds 67 stills and 7 animated walkthroughs for firms, builders, interior designers and homeowners.',
+    ],
     date: '2026-05-28',
     readingTime: 6,
     category: 'Showcase',

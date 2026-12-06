@@ -5,6 +5,13 @@ export const meta = {
     slug: '3d-rendering-process',
     title: 'Our 3D Rendering Process: From CAD File to Final Delivery in 7 Steps',
     description: 'A behind-the-scenes look at the seven-step 3D rendering process we use on every project — brief, modeling, materials, lighting, rendering, post-production, delivery.',
+    keyPoints: [
+        'Every render moves through seven steps: brief, file handoff and NDA, modeling, materials, lighting and cameras, rendering and post-production, then review and delivery.',
+        'Modeling takes 1–2 days for a typical residential project and 2–4 days for complex commercial or hospitality work.',
+        'You see a draft preview by day 3, a near-final by day 6, and get two revision rounds before final delivery.',
+        'A single exterior hero view takes 5–8 business days, six apartment interiors 8–12 days, and a 90-second walkthrough 14–18 days.',
+        'Speed things up with clean files, clear references, one decision-maker and consolidated feedback.',
+    ],
     date: '2026-04-02',
     draft: true,
     readingTime: 9,

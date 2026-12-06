@@ -4,7 +4,14 @@ import { Link } from 'react-router-dom';
 export const meta = {
     slug: 'files-for-3d-rendering',
     title: 'What Files to Send a 3D Rendering Studio: A CAD Prep Checklist',
-    description: 'Exactly what files, references and information to send your 3D rendering studio to get a fast, accurate quote and a smooth project. With downloadable checklist.',
+    description: 'Send your source CAD, SketchUp or Revit file, material specs, a mood board, reference images, marked camera angles and one named approver.',
+    keyPoints: [
+        'Studios accept DWG, DXF, SKP, RVT, MAX, 3DM, FBX, OBJ and DAE files; PDF-only plans add 1–2 days for re-modeling.',
+        'Include floor plans, all four elevations, sections if complex, a roof plan and a site plan with a North arrow.',
+        'Interiors need a furniture layout overlay; exteriors need 4–8 site photos and landscape direction.',
+        'Send 3–5 reference images and specific material specifications instead of vague briefs like "make it look modern".',
+        'Use WhatsApp for files under 100 MB and WeTransfer, Google Drive or Dropbox for larger ones.',
+    ],
     date: '2026-03-12',
     draft: true,
     readingTime: 8,

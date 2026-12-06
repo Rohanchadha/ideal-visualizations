@@ -4,7 +4,13 @@ import { Link } from 'react-router-dom';
 export const meta = {
     slug: 'hiring-3d-rendering-studio',
     title: '5 Red Flags When Hiring a 3D Rendering Studio (And How to Vet One)',
-    description: 'How to vet a 3D rendering studio before you commit — the red flags to avoid, the questions to ask, and the test render that separates good studios from bad.',
+    description: 'Vet a rendering studio by checking its portfolio, written turnaround, NDA willingness and pricing, then pay for one test render before committing.',
+    keyPoints: [
+        'The five red flags are no real portfolio, no clear timeline, refusing your NDA, quotes 3–5x below market and vague communication.',
+        'Ask to see three projects in your typology at your price tier; if they cannot show them, walk away.',
+        'Two free revision rounds per view, with a clear hourly rate beyond, is the standard to expect in writing.',
+        'A single paid test render with a short brief and fixed fee reveals skill, art direction, communication and turnaround reliability.',
+    ],
     date: '2026-04-09',
     draft: true,
     readingTime: 8,

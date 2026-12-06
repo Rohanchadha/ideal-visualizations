@@ -5,6 +5,13 @@ export const meta = {
     slug: 'types-of-3d-rendering',
     title: '10 Types of 3D Renders Every Real Estate Developer Should Know',
     description: 'A field guide to the 10 types of 3D renders used in real estate and architecture: exterior, interior, walkthrough, 360°, master plan, sections and more.',
+    keyPoints: [
+        'The 10 types are exterior, interior, walkthrough, 360° tour, floor-plan, master-plan, section, aerial, streetscape and VR/AR renders.',
+        'Walkthroughs typically run 60–180 seconds at 4K 60fps and are the highest-impact pre-sales asset.',
+        'A single villa or interior project needs exterior and interior renders, optionally with a 360° tour of the hero room.',
+        'A mid-rise pre-launch needs an exterior, master plan, unit-type interiors, a 60-second walkthrough and a 360° tour per unit type.',
+        'Streetscape renders place a building in its context and are often required for planning submissions.',
+    ],
     date: '2026-05-07',
     draft: true,
     readingTime: 10,

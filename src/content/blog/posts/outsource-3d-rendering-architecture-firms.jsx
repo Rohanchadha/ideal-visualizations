@@ -4,7 +4,14 @@ import { Link } from 'react-router-dom';
 export const meta = {
     slug: 'outsource-3d-rendering-architecture-firms',
     title: 'Why Architecture Firms Outsource 3D Rendering (And How to Choose a Partner)',
-    description: 'Why most architecture firms outsource 3D rendering, the in-house vs freelancer vs studio trade-off, what to look for in a partner, and red flags to avoid.',
+    description: 'Firms doing more than ten renders a year usually do better outsourcing to a dedicated studio than hiring in-house or using freelancers.',
+    keyPoints: [
+        'An in-house senior renderer with software and a workstation costs ₹150,000–₹250,000 a month in India, with fixed capacity.',
+        'Freelancers are pay-per-project but become unreliable at scale and cannot handle several projects in parallel.',
+        'A dedicated studio offers predictable turnaround, scalable capacity, multiple artists trained on your style and NDAs in place.',
+        'A typical first project delivers a draft by day 3, a near-final by day 6 and the final at day 8, with two free revision rounds.',
+        'Firms doing 50+ renders a year should be on a retainer with discounted rates and a dedicated artist.',
+    ],
     date: '2026-02-05',
     draft: true,
     readingTime: 12,

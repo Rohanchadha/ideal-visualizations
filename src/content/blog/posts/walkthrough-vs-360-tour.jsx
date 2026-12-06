@@ -4,7 +4,14 @@ import { Link } from 'react-router-dom';
 export const meta = {
     slug: 'walkthrough-vs-360-tour',
     title: '3D Walkthrough vs 360° Virtual Tour: Which Does Your Project Need?',
-    description: 'Cinematic 3D walkthrough vs interactive 360° virtual tour: the differences, costs, production time and when each one wins.',
+    description: 'A walkthrough is a linear video that tells a story; a 360° tour lets viewers explore interactively. Serious off-plan launches usually need both.',
+    keyPoints: [
+        'A walkthrough is a 30–180 second 4K video on a fixed path, while a 360° tour lets viewers look around and click between rooms.',
+        'Walkthroughs cost ₹80,000–₹250,000 per minute and take 10–15 days per minute in India.',
+        '360° tours cost ₹20,000–₹50,000 per scene and take 7–12 days for a 4–6 scene tour.',
+        'Use walkthroughs for launch events, YouTube, Instagram and sales-office loops; use 360° tours for website embeds, email and VR.',
+        'A typical pre-launch package puts 60–70% of the budget into a 90-second walkthrough and 20–30% into a 360° tour.',
+    ],
     date: '2026-02-12',
     draft: true,
     readingTime: 8,

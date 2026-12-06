@@ -6,6 +6,12 @@ export const meta = {
     slug: 'case-study-concept-designs-ottawa',
     title: 'Case Study: Rendering a Classical Villa for Concept Designs, Ottawa',
     description: 'How Slate Concepts delivered photoreal exterior renders of a classical residential villa for Concept Designs in Ottawa, Canada — across timezones, on the client\u2019s house style.',
+    keyPoints: [
+        'Concept Designs in Ottawa needed photoreal exteriors of a classical villa during design development, built from existing CAD and SketchUp files.',
+        'Ottawa is 9.5 hours behind Amritsar, so overnight turnarounds allowed two render rounds per 24-hour cycle instead of one.',
+        'Deliverables were two 4K daylight hero exteriors, a reusable SketchUp and Lumion scene, and an approved classical materials library.',
+        'The project shows North American firms can get reliable photoreal exteriors without hiring a local studio.',
+    ],
     date: '2026-05-22',
     readingTime: 5,
     category: 'Case Study',

@@ -42,7 +42,10 @@ export default function LocationPage() {
             '@type': 'Service',
             name: localStudio ? 'Architectural planning, interiors and turnkey construction in Amritsar' : `3D visualization for ${loc.city} clients`,
             provider: { '@id': ORG_ID },
-            areaServed: { '@type': 'City', name: loc.city },
+            areaServed: [
+                { '@type': 'City', name: loc.city },
+                ...(loc.nearbyAreas || []).map((name) => ({ '@type': 'Place', name })),
+            ],
         },
     };
 
@@ -62,6 +65,18 @@ export default function LocationPage() {
                         <p className="text-sm leading-relaxed">{loc.availability}</p>
                     </div>
                 </div>
+
+                {loc.nearbyAreas?.length > 0 && (
+                    <div className="max-w-5xl mx-auto pb-16">
+                        <h2 className="text-2xl md:text-3xl font-bold text-[#52525B] mb-4 tracking-tight">Towns we serve around {loc.city}</h2>
+                        {loc.nearbyNote && <p className="text-[#6B7280] text-base leading-relaxed mb-4">{loc.nearbyNote}</p>}
+                        <ul className="flex flex-wrap gap-2">
+                            {loc.nearbyAreas.map((name) => (
+                                <li key={name} className="bg-white border border-gray-200 rounded-full px-4 py-1.5 text-sm text-[#52525B]">{name}</li>
+                            ))}
+                        </ul>
+                    </div>
+                )}
 
                 <div className="max-w-5xl mx-auto pb-16">
                     <h2 className="text-2xl md:text-3xl font-bold text-[#52525B] mb-6 tracking-tight">Services we deliver to {loc.city}</h2>

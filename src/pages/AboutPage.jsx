@@ -24,12 +24,20 @@ export default function AboutPage() {
         about: { '@id': ORG_ID },
         mainEntity: {
             '@type': 'Person',
+            '@id': `${SITE_URL}/about#danish-seth`,
             name: 'Danish Seth',
             jobTitle: 'Principal Architect',
-            hasCredential: {
-                '@type': 'EducationalOccupationalCredential',
-                name: 'B.Arch',
-            },
+            url: `${SITE_URL}/about`,
+            hasCredential: [
+                { '@type': 'EducationalOccupationalCredential', name: 'B.Arch', credentialCategory: 'degree' },
+                {
+                    '@type': 'EducationalOccupationalCredential',
+                    name: 'Registered Architect',
+                    credentialCategory: 'license',
+                    recognizedBy: { '@type': 'Organization', name: 'Council of Architecture, India', url: 'https://www.coa.gov.in' },
+                },
+            ],
+            knowsAbout: ['Residential architecture', 'Punjab building bye-laws', 'House construction cost', 'Interior design', 'Turnkey construction'],
             worksFor: { '@id': ORG_ID },
         },
     };
@@ -57,8 +65,8 @@ export default function AboutPage() {
                         <p>{CONTACT.businessName} is based in Amritsar. Our priority is turnkey and home construction, followed by renovation and interiors. We help homeowners bring planning, design and execution together, with the responsibilities and deliverables agreed for each project.</p>
 
                         <h2>Our team</h2>
-                        <p><strong>Danish Seth</strong> is our Principal Architect, with a B.Arch qualification and registration with the Council of Architecture (CoA). He has five years of full-time experience across architecture, interiors and 3D visualization.</p>
-                        <p><strong>Mansi Seth</strong> works across interiors and marketing.</p>
+                        <p id="danish-seth"><strong>Danish Seth</strong> is our Principal Architect, with a B.Arch qualification and registration with the Council of Architecture (CoA). He has five years of full-time experience across architecture, interiors and 3D visualization, and writes the homeowner guides on our <Link to="/blog">blog</Link>. You can check any architect's registration on the <a href="https://www.coa.gov.in/index.php/ver_arch.php?lang=1" target="_blank" rel="noopener noreferrer">Council of Architecture register</a>.</p>
+                        <p id="mansi-seth"><strong>Mansi Seth</strong> works across interiors and marketing.</p>
 
                         <h2>What makes us different</h2>
                         <ul>
@@ -72,7 +80,7 @@ export default function AboutPage() {
                         <p>SketchUp and AutoCAD for modelling and planning. Lumion for photoreal rendering. Adobe Photoshop for post-production and finishing.</p>
 
                         <h2>Where we work from</h2>
-                        <p>The studio is based in <strong>Amritsar</strong>. Residential architecture, interiors and turnkey work is focused on Amritsar, Ludhiana, Chandigarh and Delhi, with execution availability confirmed per site and scope. Meetings and site visits are arranged through the enquiry conversation. Visualization work is delivered remotely worldwide.</p>
+                        <p>The studio is based in <strong>Amritsar</strong>. Residential architecture, interiors and turnkey work is focused on Amritsar and the towns around it (Tarn Taran, Ajnala, Majitha, Jandiala Guru, Rayya, Beas, Baba Bakala and Attari), Jalandhar, Ludhiana, Chandigarh and Delhi, with execution availability confirmed per site and scope. Meetings and site visits are arranged through the enquiry conversation. Visualization work is delivered remotely worldwide.</p>
 
                         <h2>Where to next</h2>
                         <p>Browse our <Link to="/services">services</Link>, see <Link to="/portfolio">our portfolio</Link>, read the <Link to="/blog">blog</Link>, or jump straight to the <Link to="/contact">contact page</Link>.</p>

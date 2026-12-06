@@ -4,7 +4,14 @@ import { Link } from 'react-router-dom';
 export const meta = {
     slug: '3d-rendering-cost',
     title: 'How Much Does 3D Rendering Cost in 2026? India, UAE & US Pricing',
-    description: 'Real 2026 pricing benchmarks for architectural 3D rendering across India, UAE, US and Canada. Cost by service type, factors that move the price, and how to budget.',
+    description: 'An exterior render costs ₹15,000–₹40,000 per view in India vs $800–$3,000 in the US. 2026 price ranges by region, service type and project budget.',
+    keyPoints: [
+        'Exterior renders run ₹15,000–₹40,000 per view in India, $400–$1,200 in the UAE and $800–$3,000 in the US.',
+        'Rush delivery in 2–3 days carries a 30–50% premium, and each extra view from the same model is 30–50% cheaper.',
+        'Budget 0.3–0.7% of total project value for visualisation, rising to 1–2% for an off-plan launch.',
+        'A complete 8–12 view render set for a single villa or office fitout in India costs ₹150,000–₹400,000.',
+        'Indian studios charge 60–80% less than equivalent-quality US or UAE studios because of a lower cost base.',
+    ],
     date: '2026-01-22',
     readingTime: 11,
     category: 'Pricing',

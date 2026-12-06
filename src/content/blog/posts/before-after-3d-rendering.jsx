@@ -5,7 +5,13 @@ import { driveImg } from '../_galleryImg';
 export const meta = {
     slug: 'before-after-3d-rendering',
     title: 'CAD to Photoreal: A Tour of Recent Slate Concepts Renders',
-    description: 'A walkthrough of recent residential, commercial and hospitality renders from real Slate Concepts projects across India and Canada — what kind of input we get and what kind of output it becomes.',
+    description: 'Recent projects show CAD or SketchUp input becoming photoreal renders; a hero exterior costs ₹15,000–₹40,000 and takes 5–10 business days.',
+    keyPoints: [
+        'A SketchUp model and CAD plans for a classical Ottawa villa became a daylight hero exterior delivered from two camera angles.',
+        'For a modern Mohali house, the still render handled brochure work while the walkthrough won the in-meeting moment.',
+        'A SketchUp model plus material specs became a lived-in interior with accurate laminates, calibrated lighting and real reflections.',
+        'A single hero exterior typically costs ₹15,000–₹40,000 in India, or $800–$3,000 for international clients, over 5–10 business days.',
+    ],
     date: '2026-03-05',
     readingTime: 6,
     category: 'Showcase',

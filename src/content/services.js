@@ -162,7 +162,7 @@ export const SERVICES = [
         pricing: 'Starts from ₹[AMOUNT] per sq ft of built-up area. Get a custom quote based on scope.',
         gallery: [],
         related: ['elevation-design', 'interior-design', 'turnkey-construction'],
-        relatedBlog: ['house-construction-cost-per-sq-ft-amritsar'],
+        relatedBlog: ['house-construction-cost-per-sq-ft-amritsar', 'building-plan-approval-amritsar', 'what-can-you-build-on-your-plot-punjab', 'architect-fees-amritsar'],
     },
     {
         slug: 'elevation-design',
@@ -192,7 +192,7 @@ export const SERVICES = [
         pricing: 'Starts from ₹[AMOUNT] per elevation set / $[AMOUNT] internationally.',
         gallery: [],
         related: ['architecture-planning', 'exterior-3d-rendering', 'turnkey-construction'],
-        relatedBlog: ['exterior-vs-interior-rendering'],
+        relatedBlog: ['what-can-you-build-on-your-plot-punjab', 'building-a-house-near-amritsar', 'exterior-vs-interior-rendering'],
     },
     {
         slug: 'interior-design',
@@ -223,7 +223,7 @@ export const SERVICES = [
         pricing: 'Design-only from ₹[AMOUNT] per sq ft. Turnkey from ₹[AMOUNT] per sq ft.',
         gallery: [],
         related: ['interior-3d-rendering', 'turnkey-construction', 'architecture-planning'],
-        relatedBlog: [],
+        relatedBlog: ['interior-design-cost-amritsar'],
     },
     {
         slug: 'turnkey-construction',
@@ -253,7 +253,7 @@ export const SERVICES = [
         pricing: 'Quoted per project after site visit. Typically ₹[AMOUNT]–₹[AMOUNT] per sq ft built-up.',
         gallery: [],
         related: ['architecture-planning', 'elevation-design', 'interior-design'],
-        relatedBlog: ['house-construction-cost-per-sq-ft-amritsar'],
+        relatedBlog: ['house-construction-cost-per-sq-ft-amritsar', 'building-a-house-near-amritsar', 'nri-guide-building-house-punjab', 'building-plan-approval-amritsar'],
     },
 ];
 

@@ -4,7 +4,14 @@ import { Link } from 'react-router-dom';
 export const meta = {
     slug: 'vray-vs-corona-vs-lumion',
     title: 'V-Ray vs Corona vs Lumion vs Unreal Engine: A Studio\'s Honest Comparison',
-    description: 'A working architectural visualization studio compares V-Ray, Corona, Lumion and Unreal Engine — strengths, weaknesses, when we use which.',
+    description: 'Use V-Ray for hero stills, Corona for interiors, Lumion for fast walkthroughs and Unreal Engine for VR. A working studio compares all four.',
+    keyPoints: [
+        'V-Ray is the photoreal benchmark for hero stills and large prints, but it is slow for animations.',
+        'Corona is easier to learn and excels at interior material realism, but it works only with 3ds Max.',
+        'Lumion trades a little photorealism for real-time previews and walkthroughs in days instead of weeks.',
+        'Unreal Engine suits VR and free-navigation real-time walkthroughs but needs high-end hardware and has a steep learning curve.',
+        'Most client work uses two engines: V-Ray or Corona for stills and Lumion or Unreal for the walkthrough.',
+    ],
     date: '2026-03-19',
     draft: true,
     readingTime: 13,

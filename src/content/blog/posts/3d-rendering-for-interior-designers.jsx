@@ -5,6 +5,13 @@ export const meta = {
     slug: '3d-rendering-for-interior-designers',
     title: 'How Interior Designers Use 3D Renders to Close More Clients',
     description: 'How working interior designers use photoreal 3D renders to close approvals faster, justify their fee and reduce expensive change orders during execution.',
+    keyPoints: [
+        'Use renders at four stages: concept, development, material lock-in with variant views, and a final set of 6–10 photoreal renders.',
+        'A typical residential apartment needs 8–12 views costing ₹100,000–₹300,000, easily absorbed into a ₹10–25 lakh design fee.',
+        'Change orders during execution cost 5–10x more than getting the same decision right at the design stage.',
+        'Show warm and cool lighting variants of the same view; a second mood costs about 50% extra and closes faster.',
+        'A 360° tour of the hero room is the most powerful close for hesitant clients.',
+    ],
     date: '2026-04-16',
     draft: true,
     readingTime: 9,

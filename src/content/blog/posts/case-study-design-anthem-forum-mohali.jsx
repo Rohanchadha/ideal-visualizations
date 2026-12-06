@@ -6,6 +6,12 @@ export const meta = {
     slug: 'case-study-design-anthem-forum-mohali',
     title: 'Case Study: Modern Residential Walkthrough for Design Anthem Forum, Mohali',
     description: 'How Slate Concepts paired a hero exterior render with a full 3D walkthrough animation for Design Anthem Forum\u2019s modern residential project in Mohali.',
+    keyPoints: [
+        'Design Anthem Forum in Mohali needed a photoreal hero exterior and a 3D walkthrough for a finalised modern residential house.',
+        'The still render works as the poster for brochures, emails, printed boards and social tiles.',
+        'The walkthrough moves the client from the street through the arrival sequence, which a still render cannot reproduce.',
+        'Pairing both covers first impression and final conviction in the sales conversation.',
+    ],
     date: '2026-05-16',
     readingTime: 5,
     category: 'Case Study',

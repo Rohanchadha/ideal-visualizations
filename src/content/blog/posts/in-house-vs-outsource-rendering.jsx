@@ -4,7 +4,14 @@ import { Link } from 'react-router-dom';
 export const meta = {
     slug: 'in-house-vs-outsource-rendering',
     title: 'In-House vs Outsourced 3D Rendering: A Cost-Benefit Analysis',
-    description: 'The true cost of in-house rendering vs outsourcing to a dedicated studio: salary, software, hardware, capacity, quality control. With numbers.',
+    description: 'An in-house senior renderer costs about ₹188,000 a month in India. Outsource below 60 renders a year, go hybrid at 60–200, build a team above 200.',
+    keyPoints: [
+        'A senior in-house renderer costs about ₹188,000 a month in India or $11,300 in the US once software, hardware and overheads are included.',
+        'That renderer produces roughly 12–18 hero stills, one 60–90 second walkthrough or three 360° tours per month.',
+        'An illustrative outsourcing budget for 15 stills a month is 2.4–3.2 times the Indian in-house estimate, so outsourcing is not automatically cheaper.',
+        'Outsource everything below 10 renders a year and use a retainer studio for 10–60 renders a year.',
+        'At 60–200 renders a year run a hybrid model; above 200, build an in-house team with outsourced overflow.',
+    ],
     date: '2026-02-26',
     draft: true,
     readingTime: 9,

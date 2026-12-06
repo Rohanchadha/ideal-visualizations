@@ -6,6 +6,13 @@ export const meta = {
     slug: 'case-study-ideal-home-designers-amritsar',
     title: 'Case Study: Ideal Home Designers, Amritsar — 45 Renders, Walkthroughs & Construction Visuals',
     description: 'How we became the long-term 3D visualization partner for Ideal Home Designers in Amritsar — exterior renders, interior sets, walkthrough animations and on-site construction documentation across 45 deliverables.',
+    keyPoints: [
+        'Ideal Home Designers in Amritsar received 45 final deliverables: 40 stills and 5 animated walkthroughs.',
+        'Work spanned modern residences, a resort, a jewellery showroom, a primary school, a temple, farmhouses and a hut residential project.',
+        'Stills, animations and construction visuals come from the same model, so there are no duplicate setup costs.',
+        'A shared house style built over two years and both teams being in Amritsar keep approvals and site visits quick.',
+        'The work covered every phase from concept and planning to marketing and construction documentation.',
+    ],
     date: '2026-05-25',
     readingTime: 7,
     category: 'Case Study',

@@ -6,6 +6,12 @@ export const meta = {
     slug: 'case-study-kitchen-decor-amritsar',
     title: 'Case Study: Interior Renders for Kitchen Decor (Jatin Narula), Amritsar',
     description: 'A behind-the-scenes look at the interior 3D rendering work Slate Concepts delivers for Kitchen Decor in Amritsar — modular kitchens, living rooms and lived-in interior sets.',
+    keyPoints: [
+        'Kitchen Decor in Amritsar commissions interior renders per project instead of keeping an in-house rendering team.',
+        'Exact laminate codes, stone slabs and fabric swatches are shared up front so renders match what the contractor is specified.',
+        'Lighting is calibrated to real window orientation and the cove, pendant and spot strategy from the lighting plan.',
+        'Each room gets 2–3 hero camera angles at 4K, with one revision round included and extra rounds at a flat per-render rate.',
+    ],
     date: '2026-05-19',
     readingTime: 5,
     category: 'Case Study',

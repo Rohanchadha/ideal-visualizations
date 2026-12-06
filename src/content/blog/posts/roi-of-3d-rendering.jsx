@@ -4,7 +4,14 @@ import { Link } from 'react-router-dom';
 export const meta = {
     slug: 'roi-of-3d-rendering',
     title: 'The ROI of Architectural Visualization: Why 3D Rendering Pays for Itself',
-    description: 'A working ROI framework for architectural 3D rendering — the cost of not rendering, the revenue impact, and a calculator for your project.',
+    description: 'Renders usually pay for themselves: one avoided change order can recover an interior render set 1.5–4x over. A simple ROI formula with worked examples.',
+    keyPoints: [
+        'Changes during construction cost 5–10x what the same change would cost at the design stage.',
+        'On a 100-unit, ₹150 crore launch, a ₹20 lakh asset bundle is about 0.13% of potential revenue.',
+        'A ₹2 lakh interior render set that prevents one ₹3–8 lakh change order pays for itself 1.5–4x over.',
+        'ROI multiple equals revenue at stake times expected lift, divided by render budget; a 5% lift on the ₹150 crore launch gives 37.5x.',
+        'Renders amplify a good project but cannot rescue poor architecture or a mispriced project.',
+    ],
     date: '2026-04-30',
     draft: true,
     readingTime: 10,

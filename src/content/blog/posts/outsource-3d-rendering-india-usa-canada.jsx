@@ -4,7 +4,14 @@ import { Link } from 'react-router-dom';
 export const meta = {
     slug: 'outsource-3d-rendering-india-usa-canada',
     title: 'Working with an Indian 3D Rendering Studio from the US & Canada',
-    description: 'A practical guide for US and Canadian architects and developers outsourcing 3D rendering to India — time zones, communication, payment, IP and quality.',
+    description: 'Indian studios cost 60–80% less than US and Canadian ones. Work async across the 9.5-hour EST gap, pay by wire or Wise, and sign an NDA first.',
+    keyPoints: [
+        'Indian studios cost 60–80% less than US and Canadian studios for equivalent quality, with elastic capacity.',
+        'India is 9.5 hours ahead of EST, so live calls fit 8–10am EST and other work runs async overnight.',
+        'Daily updates run on WhatsApp, with email for approvals and Zoom or Google Meet for one or two reviews per project.',
+        'Invoices are in USD or CAD; payment works by wire, Wise or PayPal, with monthly retainers for ongoing work.',
+        'The first project starts with a house-style intake, which makes every later project move faster.',
+    ],
     date: '2026-05-21',
     draft: true,
     readingTime: 10,

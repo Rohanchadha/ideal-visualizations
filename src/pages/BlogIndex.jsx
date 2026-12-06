@@ -61,8 +61,8 @@ export default function BlogIndex() {
     return (
         <>
             <Seo
-                title="Blog | Slate Concepts — 3D Rendering Insights & Guides"
-                description="Practical guides on architectural 3D rendering, walkthroughs, 360° tours, pricing, process, software and outsourcing — written for architects, designers and developers."
+                title="Home Building Guides for Amritsar & Punjab | Slate Concepts Blog"
+                description="Guides for building a home in Amritsar and Punjab: construction cost, map approval, plot rules in gaj, architect and interior design fees, and building from abroad. By a CoA-registered architect."
                 path="/blog"
                 jsonLd={jsonLd}
                 breadcrumb={breadcrumb}
@@ -71,7 +71,7 @@ export default function BlogIndex() {
                 eyebrow="Insights"
                 title="Blog &"
                 italic="guides"
-                subtitle="20+ deep-dive articles on architectural visualization — pricing, process, software, outsourcing, ROI and more."
+                subtitle="Practical guides for building, renovating and furnishing a home in Amritsar and the towns around it, written by our CoA-registered architect."
                 breadcrumb={breadcrumb}
             />
 
@@ -80,7 +80,7 @@ export default function BlogIndex() {
                     {visible.map((p) => (
                         <Link key={p.slug} to={`/blog/${p.slug}`} className="group block bg-white border border-gray-200 hover:border-[#F97316] rounded-3xl overflow-hidden transition-all hover:shadow-xl">
                             {p.image && (
-                                <PostThumb src={p.image} alt={p.title} />
+                                <PostThumb src={p.image} alt={p.imageAlt || p.title} />
                             )}
                             <div className="p-6">
                                 <div className="flex items-center gap-2 text-xs text-[#6B7280] mb-2">
@@ -97,8 +97,8 @@ export default function BlogIndex() {
             </div>
 
             <CtaBlock
-                title="Ready to bring your vision to life?"
-                subtitle="Share your CAD files, sketches, references, or even just an idea — and our team will provide a customized quote within one business day. Whether you need architectural design, planning, or photorealistic visualization, Slate Concepts is here to turn concepts into compelling spaces."
+                title="Planning a home in Amritsar?"
+                subtitle="Share your plot size, locality and what you want to build, and our Amritsar team will get back to you with next steps and an estimate."
             />
         </>
     );

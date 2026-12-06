@@ -1,0 +1,36 @@
+# Publishes scheduled blog posts. Posts dated in the future are hidden at build
+# time; this job redeploys on the morning a post's date arrives so it goes live
+# (page, blog index, related links and sitemap).
+#
+# Setup: Vercel > Project > Settings > Git > Deploy Hooks > create a hook for the
+# production branch, then add its URL as the repository secret
+# VERCEL_DEPLOY_HOOK_URL (GitHub > Settings > Secrets and variables > Actions).
+name: Scheduled blog publish
+
+on:
+  schedule:
+    - cron: '45 0 * * *' # 06:15 IST daily
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Redeploy even if no post is due today
+        type: boolean
+        default: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - id: check
+        run: node scripts/due-posts.mjs
+      - name: Trigger Vercel deploy
+        if: steps.check.outputs.due == 'true' || inputs.force
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "VERCEL_DEPLOY_HOOK_URL secret is not set"; exit 1; fi
+          curl -fsS -X POST "$HOOK"

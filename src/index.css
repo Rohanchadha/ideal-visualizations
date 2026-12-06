@@ -81,6 +81,10 @@
   color: var(--prose-h);
   margin-top: 3rem;
   margin-bottom: 1.25rem;
+  scroll-margin-top: 7rem;
+}
+#calculator {
+  scroll-margin-top: 7rem;
 }
 .prose-custom h3 {
   font-size: 1.5rem;

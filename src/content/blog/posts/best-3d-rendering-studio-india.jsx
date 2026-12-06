@@ -4,7 +4,14 @@ import { Link } from 'react-router-dom';
 export const meta = {
     slug: 'best-3d-rendering-studio-india',
     title: 'Best 3D Rendering Studios in India (2026): A Studio Owner\'s Guide',
-    description: 'A studio owner\'s honest guide to picking a 3D rendering studio in India in 2026 — what to look for, the major hubs and how to evaluate.',
+    description: 'There is no single best rendering studio in India; choose on portfolio fit, written turnaround and a paid test render. Hero exteriors run ₹15,000–₹40,000.',
+    keyPoints: [
+        'Judge a studio on portfolio depth in your typology, written turnaround dates, a clear revision policy, communication discipline and NDA willingness.',
+        'Major archviz hubs include Mumbai, Delhi-NCR, Bangalore, Pune, Ahmedabad, and Amritsar with Chandigarh.',
+        'Ask for at least three projects in your typology and pay for one fixed-fee test render before committing.',
+        'Hero-quality exterior work in India costs ₹15,000–₹40,000 per view; walk away from a ₹3,000 quote.',
+        'Expect two free revision rounds per view, with hourly billing beyond that agreed in writing.',
+    ],
     date: '2026-04-23',
     readingTime: 11,
     category: 'Guides',

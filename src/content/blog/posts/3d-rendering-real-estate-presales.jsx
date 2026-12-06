@@ -5,6 +5,13 @@ export const meta = {
     slug: '3d-rendering-real-estate-presales',
     title: 'How 3D Renders Accelerate Pre-Sales for Real Estate Developers',
     description: 'How photoreal 3D renders, walkthroughs and 360° tours close the conviction gap on off-plan real-estate launches and accelerate pre-sales bookings.',
+    keyPoints: [
+        'Photoreal renders build buyer conviction, shorten decision cycles, support premium pricing and reduce the need for repeated site visits.',
+        'A launch bundle covers a hero exterior, aerial master plan, unit-type interiors, amenity renders, a 60–90 second walkthrough and 360° tours.',
+        'For a 200-unit, ₹240 crore project, a full asset bundle costs about ₹15–25 lakh, roughly 0.06–0.1% of potential revenue.',
+        'A 360° tour does the work of three site visits and converts buyers who never make it to site.',
+        'Common mistakes include generic renders, no vertical 9:16 cut for Instagram, no 360° tour and assets arriving after launch.',
+    ],
     date: '2026-03-26',
     draft: true,
     readingTime: 11,

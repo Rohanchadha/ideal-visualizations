@@ -4,7 +4,14 @@ import { Link } from 'react-router-dom';
 export const meta = {
     slug: 'what-is-architectural-visualization',
     title: 'What Is Architectural Visualization? A Complete 2026 Guide',
-    description: 'Architectural visualization explained: definition, types (renders, walkthroughs, 360°, VR), software, who uses it, and how to choose a studio.',
+    description: 'Architectural visualization turns plans and sketches into renders, walkthroughs, 360° tours and VR that show how a building will look before it is built.',
+    keyPoints: [
+        'Architectural visualization turns plans, elevations, mood boards and sketches into images and experiences showing how a finished building will look.',
+        'The five types are still renders, 3D walkthroughs, 360° virtual tours, VR experiences and AR experiences.',
+        'Architecture firms, interior designers and real-estate developers are the three groups that dominate demand.',
+        'A single exterior still takes five to ten business days at standard pace; walkthroughs take ten to fifteen days per minute.',
+        'Choose a studio with a matching portfolio, documented turnaround times, transparent revisions and pricing, and willingness to sign your NDA.',
+    ],
     date: '2026-01-15',
     draft: true,
     readingTime: 10,

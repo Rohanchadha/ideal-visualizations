@@ -4,7 +4,14 @@ import { Link } from 'react-router-dom';
 export const meta = {
     slug: '3d-rendering-turnaround-time',
     title: 'How Long Does a 3D Render Take? Turnaround Time Benchmarks',
-    description: 'Real turnaround benchmarks for architectural 3D renders, walkthroughs and 360° tours — standard and rush — and how to shorten timelines on your project.',
+    description: 'Exterior and interior renders take 5–10 business days as standard, or 2–3 days on rush for a 30–50% premium. Benchmarks and how to go faster.',
+    keyPoints: [
+        'Exterior and interior renders take 5–10 business days per view, or 2–3 days on rush for a 30–50% premium.',
+        'Walkthroughs take 10–15 business days per minute, and a 4–6 scene 360° tour takes 7–12 business days.',
+        'The first view uses 40–60% of the timeline for modeling and materials; each additional view adds 1–2 days.',
+        'Same-day client feedback shaves 2–3 days off the cycle, and a clean Revit model can save two days over a messy SketchUp file.',
+        'Send clean files and a clear brief, consolidate feedback and name a single approver to shorten timelines.',
+    ],
     date: '2026-02-19',
     draft: true,
     readingTime: 7,

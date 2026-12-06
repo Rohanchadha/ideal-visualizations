@@ -8,13 +8,19 @@ import Prose from '../components/Prose';
 import { POST_BY_SLUG, POSTS_BY_DATE } from '../content/blog';
 import { isPreviewMode, onlyPublished } from '../config/visibility';
 import { SITE_URL, ORG_ID } from '../config/seo';
+import { authorOf, authorSchema } from '../content/authors';
+import { PostToc, KeyPoints, RelatedGuides } from '../components/PostOutline';
+import { outlinePost } from '../content/blog/outline';
+
+const formatDate = (d) => new Date(`${d}T00:00:00`).toLocaleDateString('en-IN', { year: 'numeric', month: 'long', day: 'numeric' });
 
 export default function BlogPost() {
     const { slug } = useParams();
     const post = POST_BY_SLUG[slug];
     if (!post) return <NotFoundPage />;
     if (post.draft && !isPreviewMode()) return <NotFoundPage />;
-    const Content = post.Content;
+    const author = authorOf(post.author);
+    const modified = post.updated && post.updated > post.date ? post.updated : post.date;
 
     const breadcrumb = [
         { name: 'Home', path: '/' },
@@ -28,8 +34,8 @@ export default function BlogPost() {
         description: post.description,
         url: `${SITE_URL}/blog/${post.slug}`,
         datePublished: post.date,
-        dateModified: post.date,
-        author: { '@type': 'Person', name: post.author || 'Danish' },
+        dateModified: modified,
+        author: authorSchema(post.author),
         publisher: { '@id': ORG_ID },
         image: post.image ? new URL(post.image, SITE_URL).href : undefined,
         mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,
@@ -53,8 +59,16 @@ export default function BlogPost() {
         ? { '@context': 'https://schema.org', ...article }
         : { '@context': 'https://schema.org', '@graph': graph };
 
-    // 3 most recent other posts (published only)
-    const others = onlyPublished(POSTS_BY_DATE).filter((p) => p.slug !== post.slug).slice(0, 3);
+    // Related guides: the post's own `related` slugs, then the same category.
+    // Published posts only; the box is hidden when nothing relevant is live.
+    const published = onlyPublished(POSTS_BY_DATE).filter((p) => p.slug !== post.slug);
+    const relatedPicks = [
+        ...(post.related || []).map((s) => published.find((p) => p.slug === s)).filter(Boolean),
+        ...published.filter((p) => p.category === post.category),
+    ];
+    const related = [...new Map(relatedPicks.map((p) => [p.slug, p])).values()].slice(0, 3);
+    const others = published.filter((p) => !related.includes(p)).slice(0, 3);
+    const { body, headings } = outlinePost(post.Content);
 
     return (
         <>
@@ -75,11 +89,20 @@ export default function BlogPost() {
             />
 
             <article className="px-6 md:px-12 pb-12">
+                <div className="max-w-3xl mx-auto">
+                    <p className="text-sm text-[#6B7280] -mt-2 mb-8">
+                        By <Link to={author.path} className="font-semibold text-[#52525B] hover:text-[#F97316]">{author.name}</Link>, {author.credentials}
+                        {' · '}
+                        {modified !== post.date
+                            ? <>Updated <time dateTime={modified}>{formatDate(modified)}</time></>
+                            : <>Published <time dateTime={post.date}>{formatDate(post.date)}</time></>}
+                    </p>
+                </div>
                 {post.image && (
                     <div className="max-w-5xl mx-auto pb-10">
                         <img
                             src={post.image}
-                            alt={post.title}
+                            alt={post.imageAlt || post.title}
                             className="w-full h-64 md:h-96 object-cover rounded-3xl bg-[#F4F4F5]"
                             width="1200"
                             height="600"
@@ -91,11 +114,20 @@ export default function BlogPost() {
                     </div>
                 )}
                 <div className="max-w-3xl mx-auto">
+                    <KeyPoints points={post.keyPoints} quickLinks={post.quickLinks} />
+                    <RelatedGuides posts={related} />
+                    <PostToc headings={headings} />
                     <Prose>
-                        <Content />
+                        {body}
                     </Prose>
                     <div className="mt-10 pt-6 border-t border-gray-200 text-sm text-[#6B7280]">
-                        Written by <strong className="text-[#52525B]">{post.author || 'Danish'}</strong> · Published {new Date(post.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+                        <p>
+                            Written by <Link to={author.path} className="font-semibold text-[#52525B] hover:text-[#F97316]">{author.name}</Link>, {author.credentials}, {author.role}.
+                        </p>
+                        <p className="mt-1">
+                            Published <time dateTime={post.date}>{formatDate(post.date)}</time>
+                            {modified !== post.date && <> · Updated <time dateTime={modified}>{formatDate(modified)}</time></>}
+                        </p>
                     </div>
                 </div>
             </article>

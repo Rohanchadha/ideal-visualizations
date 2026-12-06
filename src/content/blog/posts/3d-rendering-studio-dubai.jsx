@@ -4,7 +4,14 @@ import { Link } from 'react-router-dom';
 export const meta = {
     slug: '3d-rendering-studio-dubai',
     title: 'Hiring a 3D Rendering Studio from Dubai/UAE: What to Expect',
-    description: 'A practical guide for Dubai and UAE architects, designers and developers hiring a 3D rendering studio — local options, international remote studios, cost and workflow.',
+    description: 'Indian studios cost 60–80% less than Dubai studios for equivalent quality, with only a 1.5-hour time gap. Local vs remote options, costs and workflow.',
+    keyPoints: [
+        'Local Dubai studios typically charge 3–5x what Indian studios do, but offer same-time-zone contact and easy site visits.',
+        'Indian studios save 60–80% for equivalent quality, with a 1.5-hour time gap and the same V-Ray, Corona, Lumion and Unreal pipelines.',
+        'An off-plan tower launch bundle costs $8,000–$25,000 with us versus $40,000–$120,000 with Dubai studios.',
+        'Remote work runs on WhatsApp, email and Zoom, with NDAs signed before files move and invoicing in AED, USD or INR.',
+        'For multiple projects a year, use an Indian studio for bulk work and keep a local Dubai studio for site-critical reviews.',
+    ],
     date: '2026-05-14',
     draft: true,
     readingTime: 9,

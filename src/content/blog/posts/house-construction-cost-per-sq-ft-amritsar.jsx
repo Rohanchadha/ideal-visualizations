@@ -62,8 +62,17 @@ const FAQ = [
 export const meta = {
     slug: 'house-construction-cost-per-sq-ft-amritsar',
     title: 'House Construction Cost per Sq Ft in Amritsar',
-    seoTitle: 'House Construction Cost per Sq Ft in Amritsar | Slate Concepts',
-    description: 'House construction cost per sq ft in Amritsar: basic, standard and premium ranges, what moves the cost, locality-wise notes, example projects and FAQs.',
+    seoTitle: 'House Construction Cost per Sq Ft in Amritsar (2026) | Slate Concepts',
+    description: 'Building a house in Amritsar costs about ₹1,500–3,000 per sq ft (Dec 2026), excluding land. Finish levels, worked examples in gaj, extras and a calculator.',
+    keyPoints: [
+        `As of ${AS_OF}, building a house in Amritsar costs about ₹1,500–3,000 per sq ft of covered area, excluding land.`,
+        'Most family homes with a standard finish cost ₹1,800–2,200 per sq ft.',
+        'Approvals, design, boundary wall, water tanks, connections and a contingency usually add another 10–30%.',
+        'A G+1 house usually takes 10–14 months on site after the map is approved.',
+        'Amritsar is in seismic Zone IV, so the structure needs proper earthquake detailing. It is not the place to cut costs.',
+    ],
+    quickLinks: [{ label: 'Jump to the cost calculator', href: '#calculator' }],
+    related: ['building-plan-approval-amritsar', 'architect-fees-amritsar', 'what-can-you-build-on-your-plot-punjab'],
     date: '2026-12-03',
     readingTime: 11,
     category: 'Construction Cost',
@@ -114,7 +123,9 @@ export default function Post() {
                 These rates are for <strong>covered (built-up) area</strong>: every floor you build, measured to the outside of the walls, plus the stair room on the roof. They cover the structure, masonry, plumbing, electrical work and finishes. They do not include land or the extras listed further down.
             </p>
 
-            <ConstructionCostCalculator />
+            <div id="calculator">
+                <ConstructionCostCalculator />
+            </div>
 
             <h2>What moves the cost</h2>
             <p>Two houses of the same size in the same colony can differ by 20–30%. These are the main reasons.</p>

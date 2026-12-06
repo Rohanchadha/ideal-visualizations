@@ -4,7 +4,14 @@ import { Link } from 'react-router-dom';
 export const meta = {
     slug: 'exterior-vs-interior-rendering',
     title: 'Exterior vs Interior 3D Rendering: Differences, Uses & Costs',
-    description: 'Exterior and interior 3D rendering compared: definitions, use cases, deliverables, turnaround and cost — and when you need both.',
+    description: 'Exteriors suit pre-sales, planning and hoardings; interiors win client approvals and hospitality marketing. Most off-plan launches need both.',
+    keyPoints: [
+        'Exterior renders cost ₹15,000–₹40,000 per view in India and interiors ₹12,000–₹35,000, both taking 5–10 business days.',
+        'Interiors are typically more complex than exteriors because of furniture, fabric and lighting.',
+        'Choose exteriors for real-estate pre-sales, planning permission, architectural pitches and hoardings.',
+        'Choose interiors for interior-design client approval, hospitality marketing, off-plan unit sales and showroom design.',
+        'Almost every off-plan launch needs both: an exterior hero for attention and interiors for unit-type pre-sales.',
+    ],
     date: '2026-01-29',
     draft: true,
     readingTime: 8,
