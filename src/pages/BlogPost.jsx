@@ -90,7 +90,7 @@ export default function BlogPost() {
 
             <article className="px-6 md:px-12 pb-12">
                 <div className="max-w-3xl mx-auto">
-                    <p className="text-sm text-[#6B7280] -mt-2 mb-8">
+                    <p className="text-sm text-[#6B7280] pt-6 mb-8">
                         By <Link to={author.path} className="font-semibold text-[#52525B] hover:text-[#F97316]">{author.name}</Link>, {author.credentials}
                         {' · '}
                         {modified !== post.date
