@@ -62,7 +62,10 @@ export const FLOORS = [
 ];
 
 // Maximum ground coverage for residential plots, Punjab Urban Planning and
-// Development Building Rules 2021 (municipal bye-laws are similar). Area in m².
+// Development Building Rules 2021 (PUDA/ADA schemes). Area in m². This is the
+// conservative case: the Punjab Municipal Building Bye-Laws 2018 (cl. 4.4.4)
+// allow up to 90% on municipal plots below 150 m², so the estimate can be low
+// for small plots inside MC Amritsar limits.
 export function maxGroundCoverageSqm(plotSqm) {
     if (plotSqm <= 150) return 0.7 * plotSqm;
     if (plotSqm <= 250) return 105 + 0.65 * (plotSqm - 150);
@@ -95,7 +98,7 @@ export const EXTRAS = [
     {
         id: 'design',
         name: 'Architectural and structural design',
-        note: 'Drawings, structural design for seismic Zone V and the approval submission, if not already in your turnkey rate.',
+        note: 'Drawings, structural design for seismic Zone IV and the approval submission, if not already in your turnkey rate.',
         defaultOn: true,
         calc: ({ base }) => [base[0] * 0.03, base[1] * 0.05],
     },
@@ -194,6 +197,6 @@ export const SOURCES = [
     { label: 'Punjab minimum wages from 1 September 2025 (summary of the Labour Department notification)', url: 'https://www.legalitysimplified.com/punjab-government-revises-minimum-wages-effective-1-september-2025/' },
     { label: 'PL Capital cement dealer survey, November 2025', url: 'https://plindia.com/ResReport/Cement-28-11-25-PL.pdf' },
     { label: 'SAIL TMT price list (Fe 500D)', url: 'https://sailtmt.in/price-list/' },
-    { label: 'Punjab Kesari: Amritsar and Jalandhar in seismic Zone V under BIS IS 1893 (2025)', url: 'https://punjab.punjabkesari.in/punjab/news/people-of-these-districts-including-jalandhar-amritsar-are-in-danger-2253171' },
+    { label: 'Economic Times (Mar 2026): BIS withdraws IS 1893:2025 seismic zonation; IS 1893:2016 (Amritsar Zone IV) applies again', url: 'https://economictimes.indiatimes.com/news/india/bis-scraps-new-seismic-zonation-plan-after-govt-flags-construction-cost-surge/articleshow/129173259.cms' },
     { label: 'CGWB 2025 groundwater assessment for Amritsar district (via TerraSetu)', url: 'https://www.terrasetu.com/groundwater/district/amritsar-punjab' },
 ];

@@ -8,8 +8,7 @@ import {
     estimate, estimateCoveredAreaSqft, formatRange,
 } from '../amritsarConstructionRates';
 
-// Reviewer notes for Danish before publishing (draft: true keeps this off the
-// sitemap and noindexed):
+// Reviewer notes for Danish (not shown on the page):
 // - Confirm the three per-sq-ft tiers against current Slate site quotes.
 // - Confirm the allowances in the calculator: boundary wall per running ft,
 //   water tanks, PSPCL/MC connections and design fee %.
@@ -71,7 +70,6 @@ export const meta = {
     keyword: 'house construction cost in Amritsar',
     image: driveImg('10bOYEuxz49caqm2NrErVk09KAyeki204', 1600),
     author: 'Danish',
-    draft: true,
     faq: FAQ,
 };
 
@@ -123,7 +121,7 @@ export default function Post() {
 
             <h3>1. Structure: foundation, frame and slabs (about 40–45%)</h3>
             <p>
-                The foundation, columns, beams and slabs are the biggest single block of cost and the part you cannot upgrade later. Amritsar is now in <strong>seismic Zone V</strong> under the revised BIS earthquake code (IS 1893, 2025), up from Zone IV. Expect a little more steel and ductile detailing as per IS 13920. That adds modestly to the structure cost and is not something to save money on.
+                The foundation, columns, beams and slabs are the biggest single block of cost and the part you cannot upgrade later. Amritsar is in <strong>seismic Zone IV</strong> under the BIS earthquake code IS 1893 (Part 1):2016. A 2025 revision that moved it to Zone V was withdrawn in March 2026, so the 2016 zoning applies again. Zone IV still calls for proper ductile detailing as per IS 13920, which adds modestly to the steel and is not something to save money on.
             </p>
             <p>Current material prices that drive this part of the budget:</p>
             <ul>
@@ -201,7 +199,7 @@ export default function Post() {
             <h2>Costs most per-sq-ft quotes leave out</h2>
             <ul>
                 <li><strong>Map approval fee and labour cess:</strong> the building application fee is about ₹2.50 per sq ft of covered area, and the 1% labour welfare cess on the assessed construction cost works out to roughly ₹11 per sq ft. Other municipal charges vary by authority and are revised each year.</li>
-                <li><strong>Architectural and structural design:</strong> drawings, structural design for Zone V and the approval submission, if not part of your turnkey rate.</li>
+                <li><strong>Architectural and structural design:</strong> drawings, structural design for seismic Zone IV and the approval submission, if not part of your turnkey rate.</li>
                 <li><strong>Boundary wall and main gate</strong></li>
                 <li><strong>Underground and overhead water tanks</strong></li>
                 <li><strong>Electricity, water and sewer connections</strong> from PSPCL and the Municipal Corporation</li>
@@ -215,7 +213,7 @@ export default function Post() {
             <ul>
                 <li><strong>Ranjit Avenue:</strong> an Amritsar Improvement Trust scheme with plots commonly between 150 and 285 gaj on 30 ft roads. Most new homes here are G+1 kothis at a standard or premium finish. Check whether your block falls under the Improvement Trust or the Municipal Corporation for approvals.</li>
                 <li><strong>Green Avenue:</strong> an established residential area where premium specifications are common. Budget towards the upper end of the standard tier or into premium if you want to match neighbouring homes.</li>
-                <li><strong>Model Town:</strong> many projects here are rebuilds or extra floors on older houses. Before adding a floor, get the existing structure checked by a structural engineer, especially now that Amritsar is in Zone V. Demolition and debris removal are extra costs to budget for.</li>
+                <li><strong>Model Town:</strong> many projects here are rebuilds or extra floors on older houses. Before adding a floor, get the existing structure checked by a structural engineer, because Amritsar is in seismic Zone IV and older houses were often built without earthquake detailing. Demolition and debris removal are extra costs to budget for.</li>
                 <li><strong>Majitha Road and newer colonies:</strong> before buying or building, check that the road, water supply and sewer lines have actually reached the plot and that the colony is approved. Extending services or raising a low plot can add lakhs to the budget.</li>
             </ul>
 
