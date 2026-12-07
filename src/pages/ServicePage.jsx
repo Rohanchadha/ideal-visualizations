@@ -10,6 +10,7 @@ import { SERVICE_BY_SLUG } from '../content/services';
 import { POST_BY_SLUG } from '../content/blog';
 import { isPreviewMode } from '../config/visibility';
 import { SITE_URL, ORG_ID } from '../config/seo';
+import { PRIORITY_CITIES } from '../config/site';
 import { imagesForService } from '../config/galleryHelpers';
 
 export default function ServicePage() {
@@ -33,8 +34,8 @@ export default function ServicePage() {
         url: `${SITE_URL}/services/${s.slug}`,
         provider: { '@id': ORG_ID },
         areaServed: s.category === '3D Visualization'
-            ? ['Amritsar', 'Ludhiana', 'Chandigarh', 'Punjab', 'India']
-            : ['Amritsar', 'Ludhiana', 'Chandigarh'],
+            ? [...PRIORITY_CITIES, 'Punjab', 'India']
+            : PRIORITY_CITIES,
         serviceType: s.category,
     };
 

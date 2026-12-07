@@ -80,7 +80,7 @@ export default function AboutPage() {
                         <p>SketchUp and AutoCAD for modelling and planning. Lumion for photoreal rendering. Adobe Photoshop for post-production and finishing.</p>
 
                         <h2>Where we work from</h2>
-                        <p>The studio is based in <strong>Amritsar</strong>. Residential architecture, interiors and turnkey work is focused on Amritsar and the towns around it (Tarn Taran, Ajnala, Majitha, Jandiala Guru, Rayya, Beas, Baba Bakala and Attari), Jalandhar, Ludhiana and Chandigarh, with execution availability confirmed per site and scope. Meetings and site visits are arranged through the enquiry conversation. Visualization work is delivered remotely.</p>
+                        <p>The studio is based in <strong>Amritsar</strong>. Residential architecture, interiors and turnkey work is focused on Amritsar, Jalandhar, Ludhiana, Chandigarh, Batala, Gurdaspur and Beas, and the towns around Amritsar (Tarn Taran, Ajnala, Majitha, Jandiala Guru, Rayya, Baba Bakala and Attari), with execution availability confirmed per site and scope. Meetings and site visits are arranged through the enquiry conversation. Visualization work is delivered remotely.</p>
 
                         <h2>Where to next</h2>
                         <p>Browse our <Link to="/services">services</Link>, see <Link to="/portfolio">our portfolio</Link>, read the <Link to="/blog">blog</Link>, or jump straight to the <Link to="/contact">contact page</Link>.</p>

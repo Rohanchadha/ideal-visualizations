@@ -9,6 +9,7 @@ import { SERVICE_BY_SLUG } from '../content/services';
 import { POST_BY_SLUG } from '../content/blog';
 import { isPreviewMode } from '../config/visibility';
 import { SITE_URL, ORG_ID } from '../config/seo';
+import { PRIORITY_CITIES } from '../config/site';
 import { imagesForIndustry } from '../config/galleryHelpers';
 import GalleryGrid from '../components/GalleryGrid';
 
@@ -32,7 +33,7 @@ export default function IndustryPage() {
         url: `${SITE_URL}/industries/${ind.slug}`,
         provider: { '@id': ORG_ID },
         audience: { '@type': 'Audience', audienceType: ind.audience },
-        areaServed: ['Amritsar', 'Ludhiana', 'Chandigarh', 'Punjab', 'India'],
+        areaServed: [...PRIORITY_CITIES, 'Punjab', 'India'],
     };
 
     const relatedPosts = (ind.relatedBlog || []).map((s) => POST_BY_SLUG[s]).filter((p) => p && !p.draft);

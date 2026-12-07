@@ -1,5 +1,5 @@
 # Slate Concepts
-> Architecture, interior design and turnkey home construction studio based in Amritsar, Punjab, India. Led by Danish Seth, a B.Arch, CoA-registered architect. Residential work is focused on Amritsar and nearby towns, Jalandhar, Ludhiana and Chandigarh. 3D visualization (renders, walkthroughs, 360° tours) is used to agree designs before they are built, and is also offered on its own to architects and designers.
+> Architecture, interior design and turnkey home construction studio based in Amritsar, Punjab, India. Led by Danish Seth, a B.Arch, CoA-registered architect. Residential work is focused on Amritsar, Jalandhar, Ludhiana, Chandigarh, Batala, Gurdaspur and Beas. 3D visualization (renders, walkthroughs, 360° tours) is used to agree designs before they are built, and is also offered on its own to architects and designers.
 
 ## Canonical pages
 - [Home](https://slateconcepts.com/): services overview, founder, portfolio highlights, service area, contact
@@ -18,7 +18,7 @@
 - 3D Walkthroughs and 360° Virtual Tours
 
 ## Service area
-Amritsar (studio base) and nearby towns (Tarn Taran, Ajnala, Majitha, Jandiala Guru, Rayya, Beas, Baba Bakala, Attari), Jalandhar, Ludhiana and Chandigarh.
+Amritsar (studio base), Jalandhar, Ludhiana, Chandigarh, Batala, Gurdaspur and Beas, plus towns around Amritsar (Tarn Taran, Ajnala, Majitha, Jandiala Guru, Rayya, Baba Bakala, Attari).
 
 ## Contact
 - Studio: A.G.A Shopping Complex, 23 Taylor Road, INA Colony, Amritsar, Punjab 143001

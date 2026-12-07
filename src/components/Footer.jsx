@@ -96,8 +96,12 @@ export default function Footer() {
                     <h4 className="font-semibold mb-6 text-white uppercase tracking-wider text-sm">Locations</h4>
                     <ul className="space-y-3 text-gray-400 text-sm">
                         <li><Link to="/locations/amritsar" className="hover:text-white">Amritsar</Link></li>
+                        <li>Jalandhar</li>
                         <li>Ludhiana</li>
                         <li><Link to="/locations/chandigarh" className="hover:text-white">Chandigarh</Link></li>
+                        <li>Batala</li>
+                        <li>Gurdaspur</li>
+                        <li>Beas</li>
                     </ul>
                 </div>
 
