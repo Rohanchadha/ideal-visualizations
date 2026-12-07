@@ -60,8 +60,8 @@ export default function ContactPage() {
                         <h2 className="text-2xl font-bold mb-2 text-[#52525B]">Where we work</h2>
                         <address className="text-[#52525B] not-italic mb-3">{CONTACT.address}</address>
                         <a href={CONTACT.mapsLocation} target="_blank" rel="noopener noreferrer" onClick={() => trackEvent('cta_directions_click', { location: 'contact_page' })} className="inline-block text-[#F97316] hover:underline mb-3">Get directions to our Amritsar studio</a>
-                        <p className="text-[#6B7280] mb-2">Studio base in Amritsar. Residential projects across Amritsar, Ludhiana, Chandigarh and Delhi — meetings and site support are arranged through the enquiry conversation.</p>
-                        <p className="text-[#52525B] font-semibold">Amritsar · Ludhiana · Chandigarh · Delhi</p>
+                        <p className="text-[#6B7280] mb-2">Studio base in Amritsar. Residential projects across Amritsar, Ludhiana and Chandigarh — meetings and site support are arranged through the enquiry conversation.</p>
+                        <p className="text-[#52525B] font-semibold">Amritsar · Ludhiana · Chandigarh</p>
                         <div className="flex gap-3 mt-4">
                             <a href={CONTACT.instagram} target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-gray-100 hover:bg-[#F97316] hover:text-white flex items-center justify-center transition-colors">
                                 <Instagram className="w-5 h-5" />

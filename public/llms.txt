@@ -1,26 +1,28 @@
-# SLATE Concept Studios
-> Architectural 3D visualization studio based in Amritsar, Punjab, India. Photorealistic exterior & interior rendering, animated walkthroughs, 360° tours, elevation design, architecture planning and turnkey construction. Founded by Danish. Serving Delhi, Mumbai, Bangalore, Dubai, Chandigarh, Amritsar and 10+ other cities across India and the UAE.
+# Slate Concepts
+> Architecture, interior design and turnkey home construction studio based in Amritsar, Punjab, India. Led by Danish Seth, a B.Arch, CoA-registered architect. Residential work is focused on Amritsar and nearby towns, Jalandhar, Ludhiana and Chandigarh. 3D visualization (renders, walkthroughs, 360° tours) is used to agree designs before they are built, and is also offered on its own to architects and designers.
 
 ## Canonical pages
-- [Home](https://slateconcepts.com/): services overview, founder bio, portfolio highlights, locations, contact
-- [Gallery](https://slateconcepts.com/gallery): full archive of photoreal renders and cinematic walkthroughs
+- [Home](https://slateconcepts.com/): services overview, founder, portfolio highlights, service area, contact
+- [Amritsar](https://slateconcepts.com/locations/amritsar): architecture, interiors and construction in Amritsar
+- [Services](https://slateconcepts.com/services): all services
+- [Portfolio](https://slateconcepts.com/portfolio): renders, walkthroughs and project images
+- [About](https://slateconcepts.com/about): studio and team
+- [Blog](https://slateconcepts.com/blog): guides on building and designing homes in Amritsar and Punjab
 
 ## Services
-- Exterior 3D Rendering — photoreal exterior visualizations
-- Interior 3D Rendering — cinematic interior renderings
-- Architectural Walkthroughs — animated cinematic walkthroughs
-- 360° Views / Virtual Tours — interactive panoramas for web & VR
-- Architecture Planning — site-tailored architectural plans
-- Elevation Designing — façade and elevation design
-- Interior Designing — material, layout & styling
-- Turnkey Construction Projects — concept-to-handover execution
-- Photoshop Rendered Plans — marketing-ready 2D plans
+- Architecture Planning: house plans and building-plan approval drawings
+- Elevation Design: front elevations and façades
+- Interior Design: layouts, materials and styling
+- Turnkey Construction: concept-to-handover house construction and renovation
+- Exterior and Interior 3D Rendering
+- 3D Walkthroughs and 360° Virtual Tours
 
 ## Service area
-Amritsar (HQ), Chandigarh, Mohali, Jalandhar, Ludhiana, Bathinda, Manali, Shimla, Delhi, Noida, Gurgaon, Mumbai, Bangalore, Hyderabad, Kolkata, Pune, Dubai.
+Amritsar (studio base) and nearby towns (Tarn Taran, Ajnala, Majitha, Jandiala Guru, Rayya, Beas, Baba Bakala, Attari), Jalandhar, Ludhiana and Chandigarh.
 
 ## Contact
-- Email: danish@slateconcepts.com
+- Studio: A.G.A Shopping Complex, 23 Taylor Road, INA Colony, Amritsar, Punjab 143001
 - Phone / WhatsApp: +91 96467 24313
+- Email: danish@slateconcepts.com
 - Instagram: https://www.instagram.com/slate.concepts/
 - Behance: https://www.behance.net/idealvisuali

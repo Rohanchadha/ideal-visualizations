@@ -32,7 +32,7 @@ export default function IndustryPage() {
         url: `${SITE_URL}/industries/${ind.slug}`,
         provider: { '@id': ORG_ID },
         audience: { '@type': 'Audience', audienceType: ind.audience },
-        areaServed: ['India', 'United Arab Emirates', 'United States', 'Canada'],
+        areaServed: ['Amritsar', 'Ludhiana', 'Chandigarh', 'Punjab', 'India'],
     };
 
     const relatedPosts = (ind.relatedBlog || []).map((s) => POST_BY_SLUG[s]).filter((p) => p && !p.draft);

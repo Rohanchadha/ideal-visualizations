@@ -7,7 +7,10 @@
   "cleanUrls": true,
   "redirects": [
     { "source": "/gallery", "destination": "/portfolio", "permanent": true },
-    { "source": "/privacy", "destination": "/privacy-policy", "permanent": true }
+    { "source": "/privacy", "destination": "/privacy-policy", "permanent": true },
+    { "source": "/locations/:city(delhi-ncr|dubai|mumbai|toronto|new-york)", "destination": "/services/exterior-3d-rendering", "permanent": true },
+    { "source": "/blog/best-3d-rendering-studio-india", "destination": "/services/exterior-3d-rendering", "permanent": true },
+    { "source": "/blog/:slug(case-study-concept-designs-ottawa|3d-rendering-portfolio-showcase)", "destination": "/portfolio", "permanent": true }
   ],
   "headers": [
     {

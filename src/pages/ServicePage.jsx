@@ -33,8 +33,8 @@ export default function ServicePage() {
         url: `${SITE_URL}/services/${s.slug}`,
         provider: { '@id': ORG_ID },
         areaServed: s.category === '3D Visualization'
-            ? ['India', 'United Arab Emirates', 'United States', 'Canada', 'United Kingdom']
-            : ['Amritsar', 'Ludhiana', 'Chandigarh', 'Delhi'],
+            ? ['Amritsar', 'Ludhiana', 'Chandigarh', 'Punjab', 'India']
+            : ['Amritsar', 'Ludhiana', 'Chandigarh'],
         serviceType: s.category,
     };
 

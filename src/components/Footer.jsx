@@ -98,7 +98,6 @@ export default function Footer() {
                         <li><Link to="/locations/amritsar" className="hover:text-white">Amritsar</Link></li>
                         <li>Ludhiana</li>
                         <li><Link to="/locations/chandigarh" className="hover:text-white">Chandigarh</Link></li>
-                        <li><Link to="/locations/delhi-ncr" className="hover:text-white">Delhi-NCR</Link></li>
                     </ul>
                 </div>
 

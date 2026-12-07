@@ -13,6 +13,7 @@ export const meta = {
         'The project shows North American firms can get reliable photoreal exteriors without hiring a local studio.',
     ],
     date: '2026-05-22',
+    draft: true,
     readingTime: 5,
     category: 'Case Study',
     keyword: 'architectural rendering Canada',

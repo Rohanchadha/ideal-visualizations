@@ -14,6 +14,7 @@ export const meta = {
         'The full gallery holds 67 stills and 7 animated walkthroughs for firms, builders, interior designers and homeowners.',
     ],
     date: '2026-05-28',
+    draft: true,
     readingTime: 6,
     category: 'Showcase',
     keyword: '3d rendering portfolio',

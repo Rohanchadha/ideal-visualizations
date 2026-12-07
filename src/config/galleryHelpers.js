@@ -77,11 +77,6 @@ const SERVICE_LABELS = {
 const LOCATION_SLUG_TO_CITIES = {
     'amritsar': ['Amritsar'],
     'chandigarh': ['Mohali', 'Chandigarh', 'Panchkula'],
-    'delhi-ncr': ['Delhi', 'New Delhi', 'Noida', 'Gurgaon', 'Faridabad'],
-    'mumbai': ['Mumbai'],
-    'dubai': ['Dubai'],
-    'toronto': ['Toronto', 'Ottawa', 'Mississauga', 'Brampton'],
-    'new-york': ['New York', 'Brooklyn', 'Manhattan'],
 };
 
 export function imagesForLocation(slug, max = 6) {

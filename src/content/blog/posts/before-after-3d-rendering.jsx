@@ -37,7 +37,7 @@ export default function Post() {
             <p>The fastest way to understand what architectural visualization actually delivers is to look at the kind of brief that comes in and the kind of render that goes out. Below is a walk through recent Slate Concepts projects — real clients, real renders — grouped by typology so you can calibrate against your own work.</p>
 
             <h2>Classical residential villa — Concept Designs, Ottawa</h2>
-            <p>SketchUp model and CAD plans in. Hero exterior render out: dressed-stone façade, slate roof, classical fenestration, daylight. Two camera angles delivered. Full project notes in the <Link to="/blog/case-study-concept-designs-ottawa">Concept Designs case study</Link>.</p>
+            <p>SketchUp model and CAD plans in. Hero exterior render out: dressed-stone façade, slate roof, classical fenestration, daylight. Two camera angles delivered.</p>
             <Img id="1PpxhA81OqmT_yL3ky7UUrD5_GoCIKxO8" alt="Classical residential villa exterior — Concept Designs, Ottawa" />
 
             <h2>Modern residential house — Design Anthem Forum, Mohali</h2>

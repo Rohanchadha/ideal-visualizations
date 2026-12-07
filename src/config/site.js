@@ -30,7 +30,7 @@ export const whatsappLink = (msg = CONTACT.whatsappMessage) =>
     `https://wa.me/${CONTACT.phoneRaw}?text=${encodeURIComponent(msg)}`;
 
 // Priority residential service cities. Amritsar is the studio base.
-export const PRIORITY_CITIES = ['Amritsar', 'Ludhiana', 'Chandigarh', 'Delhi'];
+export const PRIORITY_CITIES = ['Amritsar', 'Ludhiana', 'Chandigarh'];
 export const STUDIO_BASE_CITY = 'Amritsar';
 
 // Lead form endpoint — handled by api/callback.js (Vercel Serverless Function
@@ -54,7 +54,7 @@ export const SERVICES_OFFERED = [
 export const COUNTRIES = [
     {
         code: 'IN', name: 'India', dial: '+91',
-        cities: ['Amritsar', 'Chandigarh', 'Jalandhar', 'Ludhiana', 'Mohali', 'Bathinda', 'Manali', 'Shimla', 'Delhi', 'Mumbai', 'Bangalore', 'Noida', 'Gurgaon', 'Hyderabad', 'Kolkata', 'Pune', 'Other']
+        cities: ['Amritsar', 'Tarn Taran', 'Batala', 'Gurdaspur', 'Pathankot', 'Jalandhar', 'Kapurthala', 'Ludhiana', 'Chandigarh', 'Mohali', 'Bathinda', 'Other']
     },
     { code: 'AE', name: 'UAE', dial: '+971', cities: ['Dubai', 'Abu Dhabi', 'Sharjah', 'Ajman', 'Other'] },
     { code: 'US', name: 'United States', dial: '+1', cities: ['New York', 'Los Angeles', 'San Francisco', 'Chicago', 'Houston', 'Other'] },

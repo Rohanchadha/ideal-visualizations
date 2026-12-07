@@ -26,10 +26,10 @@ export const INDUSTRIES = [
             { name: '[Project Name 3]', city: '[City]', scope: '[e.g. Mixed-use complex, master-plan render + 12 unit interior views]', turnaround: '21 business days', placeholder: true },
         ],
         pricing: [
-            { service: 'Exterior render (per view)', price: 'from ₹[AMOUNT] / $[AMOUNT]' },
-            { service: 'Interior render (per view)', price: 'from ₹[AMOUNT] / $[AMOUNT]' },
-            { service: 'Walkthrough (per minute)', price: 'from ₹[AMOUNT] / $[AMOUNT]' },
-            { service: '360° tour (per scene)', price: 'from ₹[AMOUNT] / $[AMOUNT]' },
+            { service: 'Exterior render (per view)', price: 'from ₹[AMOUNT]' },
+            { service: 'Interior render (per view)', price: 'from ₹[AMOUNT]' },
+            { service: 'Walkthrough (per minute)', price: 'from ₹[AMOUNT]' },
+            { service: '360° tour (per scene)', price: 'from ₹[AMOUNT]' },
             { service: 'Volume / retainer', price: 'Custom — discounts at 10+ views/month' },
         ],
         faqs: [
@@ -65,9 +65,9 @@ export const INDUSTRIES = [
             { name: '[Showroom Name]', city: '[City]', scope: '[e.g. retail fitout, hero render + 360° tour]', turnaround: '12 business days', placeholder: true },
         ],
         pricing: [
-            { service: 'Interior render (per view)', price: 'from ₹[AMOUNT] / $[AMOUNT]' },
+            { service: 'Interior render (per view)', price: 'from ₹[AMOUNT]' },
             { service: 'Lighting variant (same view)', price: '50% of original view' },
-            { service: '360° tour (per scene)', price: 'from ₹[AMOUNT] / $[AMOUNT]' },
+            { service: '360° tour (per scene)', price: 'from ₹[AMOUNT]' },
             { service: 'Designer retainer (5+ views/month)', price: 'Custom — talk to us' },
         ],
         faqs: [
@@ -102,11 +102,11 @@ export const INDUSTRIES = [
             { name: '[Villa Cluster]', city: '[City]', scope: '[e.g. 12 luxury villas, exterior + interior bundle + aerial fly-through]', turnaround: '21 business days', placeholder: true },
         ],
         pricing: [
-            { service: 'Project-level launch bundle', price: 'from ₹[AMOUNT] / $[AMOUNT]' },
-            { service: 'Master-plan render', price: 'from ₹[AMOUNT] / $[AMOUNT]' },
-            { service: 'Unit-type render set', price: 'from ₹[AMOUNT] / $[AMOUNT]' },
-            { service: 'Walkthrough (60–90s)', price: 'from ₹[AMOUNT] / $[AMOUNT]' },
-            { service: '360° tour (per unit type)', price: 'from ₹[AMOUNT] / $[AMOUNT]' },
+            { service: 'Project-level launch bundle', price: 'from ₹[AMOUNT]' },
+            { service: 'Master-plan render', price: 'from ₹[AMOUNT]' },
+            { service: 'Unit-type render set', price: 'from ₹[AMOUNT]' },
+            { service: 'Walkthrough (60–90s)', price: 'from ₹[AMOUNT]' },
+            { service: '360° tour (per unit type)', price: 'from ₹[AMOUNT]' },
         ],
         faqs: [
             { q: 'How long does a full launch bundle take?', a: 'Typically 3–4 weeks for a tower or township launch bundle. We can compress to 2 weeks on rush.' },

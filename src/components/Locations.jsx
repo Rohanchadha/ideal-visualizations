@@ -6,22 +6,6 @@ import { PRIORITY_CITIES, STUDIO_BASE_CITY } from '../config/site';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const otherLocations = [
-    "Jalandhar",
-    "Mohali",
-    "Bathinda",
-    "Manali",
-    "Shimla",
-    "Dubai",
-    "Mumbai",
-    "Bangalore",
-    "Noida",
-    "Gurgaon",
-    "Hyderabad",
-    "Kolkata",
-    "Canada"
-];
-
 export default function Locations() {
     const sectionRef = useRef(null);
 
@@ -76,22 +60,10 @@ export default function Locations() {
                     ))}
                 </div>
 
-                <p className="text-[#6B7280] text-sm md:text-base max-w-2xl mt-14 mb-6">
+                <p className="text-[#6B7280] text-sm md:text-base max-w-2xl mt-14">
                     <strong className="text-[#52525B]">3D visualization is delivered remotely</strong>, so rendering,
-                    walkthrough and 360° work is not limited to those cities. We have produced visualization
-                    for clients in:
+                    walkthrough and 360° work is also available to architects and designers outside these cities.
                 </p>
-
-                <div className="flex flex-wrap justify-center gap-2.5 md:gap-3">
-                    {otherLocations.map((loc, i) => (
-                        <div
-                            key={i}
-                            className="location-pill shrink-0 whitespace-nowrap bg-transparent border border-gray-300 px-4 h-9 md:px-5 md:h-10 rounded-full text-sm md:text-[15px] font-medium text-[#6B7280] flex items-center justify-center"
-                        >
-                            <span className="leading-none pt-0.5">{loc}</span>
-                        </div>
-                    ))}
-                </div>
             </div>
         </section>
     );

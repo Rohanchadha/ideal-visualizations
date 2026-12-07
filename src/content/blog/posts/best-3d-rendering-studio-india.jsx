@@ -13,6 +13,7 @@ export const meta = {
         'Expect two free revision rounds per view, with hourly billing beyond that agreed in writing.',
     ],
     date: '2026-04-23',
+    draft: true,
     readingTime: 11,
     category: 'Guides',
     keyword: 'best 3d rendering studio india',

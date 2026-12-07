@@ -72,7 +72,7 @@ export default function AboutPage() {
                         <ul>
                             <li><strong>Full-stack studio.</strong> We don't only render. We also plan, design and build. That means our renders carry a working architect's eye for what is buildable, what costs money and what reads well in the field.</li>
                             <li><strong>Accountable team, not freelancers.</strong> Every project has a named lead. No rotating cast. No mid-project handoffs.</li>
-                            <li><strong>India-base pricing, international-grade communication.</strong> Same-day WhatsApp response. English-language working environment. Time-zone overlap with Asia, Europe, the Middle East and the East Coast of North America.</li>
+                            <li><strong>Quick, clear communication.</strong> Same-day WhatsApp response, and every design decision is agreed on 3D views before work starts on site.</li>
                             <li><strong>NDA-first.</strong> Every project starts with your NDA signed. Your unbuilt work stays confidential.</li>
                         </ul>
 
@@ -80,7 +80,7 @@ export default function AboutPage() {
                         <p>SketchUp and AutoCAD for modelling and planning. Lumion for photoreal rendering. Adobe Photoshop for post-production and finishing.</p>
 
                         <h2>Where we work from</h2>
-                        <p>The studio is based in <strong>Amritsar</strong>. Residential architecture, interiors and turnkey work is focused on Amritsar and the towns around it (Tarn Taran, Ajnala, Majitha, Jandiala Guru, Rayya, Beas, Baba Bakala and Attari), Jalandhar, Ludhiana, Chandigarh and Delhi, with execution availability confirmed per site and scope. Meetings and site visits are arranged through the enquiry conversation. Visualization work is delivered remotely worldwide.</p>
+                        <p>The studio is based in <strong>Amritsar</strong>. Residential architecture, interiors and turnkey work is focused on Amritsar and the towns around it (Tarn Taran, Ajnala, Majitha, Jandiala Guru, Rayya, Beas, Baba Bakala and Attari), Jalandhar, Ludhiana and Chandigarh, with execution availability confirmed per site and scope. Meetings and site visits are arranged through the enquiry conversation. Visualization work is delivered remotely.</p>
 
                         <h2>Where to next</h2>
                         <p>Browse our <Link to="/services">services</Link>, see <Link to="/portfolio">our portfolio</Link>, read the <Link to="/blog">blog</Link>, or jump straight to the <Link to="/contact">contact page</Link>.</p>
