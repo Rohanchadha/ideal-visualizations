@@ -159,7 +159,7 @@ export default function Post() {
                 The construction rate per sq ft outside the city is close to Amritsar rates, because cement, steel, bricks and skilled trades come from the same markets. Add for transport, site access and services. Our <PostLink slug="house-construction-cost-per-sq-ft-amritsar">house construction cost guide</PostLink> has current ranges and a calculator.
             </p>
             <p>
-                Timelines are similar: about 10–14 months on site for a G+1 house after approval. Starting between October and December lets you finish the slabs before the monsoon.
+                Timelines are similar: about 12–18 months on site for a G+1 house after approval. Starting between October and December lets you finish the slabs before the monsoon.
             </p>
 
             <h2>Step 5: managing the site from a distance</h2>

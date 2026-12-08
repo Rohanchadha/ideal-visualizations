@@ -146,7 +146,7 @@ export const DEFAULT_EXTRAS = Object.fromEntries(EXTRAS.map((e) => [e.id, e.defa
 
 // On-site months once the plan is approved.
 export function timelineMonths(floors, coveredSqft) {
-    const base = { 1: [8, 10], 2: [10, 14], 3: [13, 17] }[floors] || [10, 14];
+    const base = { 1: [9, 12], 2: [12, 18], 3: [15, 22] }[floors] || [12, 18];
     const extra = coveredSqft > 4000 ? 2 : 0;
     return [base[0] + extra, base[1] + extra];
 }
@@ -192,9 +192,9 @@ export const SOURCES = [
     { label: 'Punjab Urban Planning and Development Building Rules, 2021 (ground coverage)', url: 'https://indiacode.ecourtsindia.com/rules/the-punjab-urban-planning-and-development-building-rules-2021-27da343d/' },
     { label: 'Punjabi Jagran: self-certified building plans for residential plots up to 500 gaj (sq yd) (Punjab Municipal Building Bye-laws amendment, 1 Feb 2024)', url: 'https://www.punjabijagran.com/punjab/chandigarh-relief-building-plans-for-properties-up-to-a-certain-size-will-be-easily-approved-approval-will-be-granted-based-on-an-architect-s-self-certification-9699085.html' },
     { label: 'GLADA: building plan approval for residential plots up to 500 gaj (sq yd)', url: 'https://www.glada.gov.in/en/download-rts-form/get-building-plans-approved' },
-    { label: 'The Tribune: Punjab brick prices rise to ₹8,000 per 1,000 (Dec 2025)', url: 'https://www.tribuneindia.com/news/punjab/rain-fury-high-input-costs-push-punjab-brick-prices-to-new-high/' },
+    { label: 'The Tribune: Amritsar brick market price ₹10,500 per 1,000 (Jul 2026)', url: 'https://www.tribuneindia.com/news/punjab/rising-brick-prices-delay-rural-development-works-in-punjab/' },
     { label: 'Hindustan Times: Punjab sand pit-head price ₹7 per cu ft, gravel ₹9 (Apr 2025)', url: 'https://www.hindustantimes.com/cities/chandigarh-news/punjab-cabinet-tweaks-mining-policy-to-reduce-sand-gravel-prices-101743709027174.html' },
-    { label: 'Punjab minimum wages from 1 September 2025 (summary of the Labour Department notification)', url: 'https://www.legalitysimplified.com/punjab-government-revises-minimum-wages-effective-1-september-2025/' },
+    { label: 'Punjab minimum wages from 1 May 2026 (Labour Department notification)', url: 'https://www.sgcms.com/regulatory-updates/wp-content/uploads/2026/05/Revision-of-Minimum-wages-Notification-01.05.2026.pdf' },
     { label: 'PL Capital cement dealer survey, November 2025', url: 'https://plindia.com/ResReport/Cement-28-11-25-PL.pdf' },
     { label: 'SAIL TMT price list (Fe 500D)', url: 'https://sailtmt.in/price-list/' },
     { label: 'Economic Times (Mar 2026): BIS withdraws IS 1893:2025 seismic zonation; IS 1893:2016 (Amritsar Zone IV) applies again', url: 'https://economictimes.indiatimes.com/news/india/bis-scraps-new-seismic-zonation-plan-after-govt-flags-construction-cost-surge/articleshow/129173259.cms' },

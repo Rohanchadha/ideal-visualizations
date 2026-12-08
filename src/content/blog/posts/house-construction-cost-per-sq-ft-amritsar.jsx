@@ -33,7 +33,7 @@ const FAQ = [
     },
     {
         q: 'How long does it take to build a house in Amritsar?',
-        a: 'A ground-floor house usually takes 8–10 months on site, a G+1 house 10–14 months and a G+2 house 13–17 months, after the map is approved. Allow 14–18 months from first design meeting to moving in. Starting between October and December helps you finish the slabs before the July–September monsoon.',
+        a: 'A ground-floor house usually takes 9–12 months on site, a G+1 house 12–18 months and a G+2 house 15–22 months, after the map is approved. Allow 16–20 months from first design meeting to moving in for a G+1 house. Starting between October and December helps you finish the slabs before the July–September monsoon.',
     },
     {
         q: 'What is the difference between a design-only and a turnkey contract?',
@@ -54,7 +54,7 @@ const FAQ = [
             { label: 'Amritsar construction rates — TrustNivasa', url: 'https://trustnivasa.com/house-construction-amritsar/' },
             { label: 'Amritsar house-cost calculator — Member of Architecture', url: 'https://www.memberofarchitecture.com/home-cost-calculator/amritsar' },
             { label: 'Punjab Urban Planning and Development Building Rules, 2021', url: 'https://indiacode.ecourtsindia.com/rules/the-punjab-urban-planning-and-development-building-rules-2021-27da343d/' },
-            { label: 'Punjab brick-price reporting — The Tribune', url: 'https://www.tribuneindia.com/news/punjab/rain-fury-high-input-costs-push-punjab-brick-prices-to-new-high/' },
+            { label: 'Punjab brick-price reporting — The Tribune', url: 'https://www.tribuneindia.com/news/punjab/rising-brick-prices-delay-rural-development-works-in-punjab/' },
         ],
     },
 ];
@@ -68,12 +68,13 @@ export const meta = {
         `As of ${AS_OF}, building a house in Amritsar costs about ₹1,500–3,000 per sq ft of covered area, excluding land.`,
         'Most family homes with a standard finish cost ₹1,800–2,200 per sq ft.',
         'Approvals, design, boundary wall, water tanks, connections and a contingency usually add another 10–30%.',
-        'A G+1 house usually takes 10–14 months on site after the map is approved.',
+        'A G+1 house usually takes 12–18 months on site after the map is approved.',
         'Amritsar is in seismic Zone IV, so the structure needs proper earthquake detailing. It is not the place to cut costs.',
     ],
     quickLinks: [{ label: 'Jump to the cost calculator', href: '#calculator' }],
     related: ['building-plan-approval-amritsar', 'architect-fees-amritsar', 'what-can-you-build-on-your-plot-punjab'],
     date: '2026-12-03',
+    updated: '2026-12-08',
     readingTime: 11,
     category: 'Construction Cost',
     keyword: 'house construction cost in Amritsar',
@@ -138,7 +139,7 @@ export default function Post() {
             <ul>
                 <li><strong>Cement:</strong> about ₹330–420 per 50 kg bag, depending on brand and grade.</li>
                 <li><strong>TMT steel (Fe 500/500D):</strong> about ₹58–66 per kg at retail.</li>
-                <li><strong>Bricks:</strong> about ₹8,000 per 1,000 in Punjab, up from ₹7,000 after the 2025 monsoon (The Tribune, December 2025).</li>
+                <li><strong>Bricks:</strong> about ₹10,500–12,000 per 1,000 in Amritsar (₹10.50–12 a brick). The Tribune reported a market price of ₹10,500 per 1,000 in Amritsar in July 2026, against an official rate of ₹8,200, and prices have kept rising since.</li>
                 <li><strong>Sand and gravel:</strong> the government pit-head price is ₹7 per cu ft for sand and ₹9 for gravel. The delivered price in the city is higher once transport is added.</li>
             </ul>
 
@@ -154,7 +155,7 @@ export default function Post() {
 
             <h3>4. Labour (about 25–30%, spread across every stage)</h3>
             <p>
-                Labour is part of every stage above. Punjab's minimum wages from 1 September 2025 are about ₹451 a day for unskilled workers and ₹516 for skilled workers. Experienced masons and finishing trades in Amritsar are paid more than that, and work slows around Diwali and the harvest seasons.
+                Labour is part of every stage above. Punjab's minimum wages from 1 May 2026 are about ₹519 a day for unskilled workers and ₹593 for skilled workers, but site rates are well above that: on our Amritsar sites, masons and skilled trades typically take ₹800–1,000 a day. Work slows around Diwali and the harvest seasons.
             </p>
 
             <h3>How a typical budget splits by stage</h3>
@@ -230,7 +231,7 @@ export default function Post() {
 
             <h2>When to start and how long it takes</h2>
             <p>
-                Once the map is approved, plan for about <strong>8–10 months</strong> on site for a ground-floor house, <strong>10–14 months</strong> for G+1 and <strong>13–17 months</strong> for G+2. Allow <strong>14–18 months</strong> from the first design meeting to moving in. If you can, start excavation between October and December so that slabs are cast before the July–September monsoon, and avoid plastering in heavy rain.
+                Once the map is approved, plan for about <strong>9–12 months</strong> on site for a ground-floor house, <strong>12–18 months</strong> for G+1 and <strong>15–22 months</strong> for G+2. For a G+1 house, allow <strong>16–20 months</strong> from the first design meeting to moving in. If you can, start excavation between October and December so that slabs are cast before the July–September monsoon, and avoid plastering in heavy rain.
             </p>
 
             <section aria-labelledby="construction-cost-faq">
