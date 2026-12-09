@@ -88,6 +88,30 @@ test('3D-only posts without Amritsar are hidden as drafts', async () => {
     }
 });
 
+test('every internal page link resolves to a published route or permanent alias', async () => {
+    const config = JSON.parse(await readFile('vercel.json', 'utf8'));
+    const published = new Set(renderer.publishedPaths);
+    const aliases = new Map(config.redirects.map(({ source, destination }) => [source, destination]));
+    const broken = new Set();
+    const origin = 'https://slateconcepts.com';
+
+    for (const pathname of renderer.publishedPaths) {
+        const { html } = await renderer.render(pathname);
+        const document = load(html);
+        document('a[href]').each((_, element) => {
+            const href = document(element).attr('href');
+            const url = new URL(href, `${origin}${pathname}`);
+            if (!['https:', 'http:'].includes(url.protocol)) return;
+            if (!['slateconcepts.com', 'www.slateconcepts.com'].includes(url.hostname)) return;
+            const target = url.pathname.replace(/\/$/, '') || '/';
+            const destination = aliases.get(target) || target;
+            if (!published.has(destination)) broken.add(`${pathname} -> ${href}`);
+        });
+    }
+
+    assert.deepEqual([...broken], [], 'Internal links must not point to drafts, scheduled posts or missing pages');
+});
+
 test('every published page has complete initial HTML and matching metadata', async () => {
     for (const pathname of renderer.publishedPaths) {
         const file = pathname === '/' ? 'dist/index.html' : `dist${pathname}.html`;

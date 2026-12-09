@@ -61,7 +61,7 @@ export default function Post() {
             <Img id="1BDhp7TlI3CVQaWj6WphN1nnDltgUSzDo" alt="Kitchen Decor — interior set, Amritsar" />
 
             <h2>Why this is the model for designer firms</h2>
-            <p>Kitchen Decor can commission visualization on a per-project basis rather than maintain a dedicated in-house rendering team. The cost comparison depends on workload and scope. We discuss the workflow in <Link to="/blog/3d-rendering-for-interior-designers">3D rendering for interior designers</Link> and the trade-offs in <Link to="/blog/in-house-vs-outsource-rendering">in-house vs outsource rendering</Link>.</p>
+            <p>Kitchen Decor can commission visualization on a per-project basis rather than maintain a dedicated in-house rendering team. The cost comparison depends on workload and scope. See our <Link to="/services/interior-3d-rendering">interior 3D rendering service</Link> for deliverables and our <Link to="/process">visualization workflow</Link> for how a commission runs.</p>
 
             <p><strong>Are you an interior designer in Amritsar, Delhi or anywhere in India?</strong> Send your SketchUp files and a moodboard to <a href="mailto:danish@slateconcepts.com">danish@slateconcepts.com</a> or WhatsApp +91 96467 24313 — we will quote within an hour and start within the week.</p>
         </>

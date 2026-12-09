@@ -81,7 +81,7 @@ export default function Post() {
                 <li>Phases covered: concept → planning → marketing → construction documentation</li>
             </ul>
 
-            <p>See every asset in the <Link to="/portfolio">complete gallery</Link>. Want to set up a similar long-term arrangement for your firm? Read <Link to="/blog/outsource-3d-rendering-architecture-firms">how architecture firms outsource 3D rendering</Link>, or message us on WhatsApp at +91 96467 24313.</p>
+            <p>See every asset in the <Link to="/portfolio">complete gallery</Link>. Want to set up a similar long-term arrangement for your firm? See our <Link to="/process">visualization workflow</Link>, or message us on WhatsApp at +91 96467 24313.</p>
         </>
     );
 }

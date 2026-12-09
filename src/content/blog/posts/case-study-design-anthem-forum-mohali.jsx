@@ -61,7 +61,7 @@ export default function Post() {
             <Img id="1APBR9B_S-bSbvdA2jfDrI5QrzJ2EkBbi" alt="Design Anthem Forum — modern residential house exterior render, Mohali" />
 
             <h2>The walkthrough animation</h2>
-            <p>The walkthrough is where the project comes alive. It moves the client from the street, around the façade, and through the key arrival sequences — which is exactly the moment a still render cannot reproduce. We covered when this kind of animation is the right call (versus a static 360 tour) in <Link to="/blog/walkthrough-vs-360-tour">walkthrough vs 360 tour</Link>.</p>
+            <p>The walkthrough is where the project comes alive. It moves the client from the street, around the façade, and through the key arrival sequences — which is exactly the moment a still render cannot reproduce. A <Link to="/services/3d-walkthrough-animation">3D walkthrough animation</Link> follows a fixed camera path, while a <Link to="/services/360-virtual-tour">360° virtual tour</Link> lets the viewer look around and navigate between scenes.</p>
 
             <DriveVideo id="1YqRVfdMpziCtj6KnJ6tdWiDcsH5F7cQY" title="Design Anthem Forum — modern residential walkthrough animation" />
 

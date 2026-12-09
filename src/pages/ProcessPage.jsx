@@ -128,7 +128,7 @@ export default function ProcessPage() {
                             <li>360° tour: <strong>7–12 business days</strong> for a typical 4–6 scene tour.</li>
                             <li>Rush available at 30–50% premium — typically 2–3 days for stills.</li>
                         </ul>
-                        <p>For more on what drives turnaround, see our <Link to="/blog/3d-rendering-turnaround-time">turnaround guide</Link>.</p>
+                        <p>For a delivery date based on your scope and revision needs, <Link to="/contact">send us your visualization brief</Link>.</p>
 
                         <h2>What we need for a visualization brief</h2>
                         <ul>
@@ -137,7 +137,7 @@ export default function ProcessPage() {
                             <li>Reference images of renders you like — style, lighting and mood.</li>
                             <li>Time-of-day preference (daylight, twilight, night) and any specific atmospheric notes.</li>
                         </ul>
-                        <p>Full file checklist in our <Link to="/blog/files-for-3d-rendering">CAD prep guide</Link>.</p>
+                        <p>Not sure whether your files are ready? <Link to="/contact">Contact us to confirm the inputs for your project</Link>.</p>
                     </Prose>
                 </div>
             </div>

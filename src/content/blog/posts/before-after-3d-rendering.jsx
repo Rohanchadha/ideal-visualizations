@@ -53,7 +53,7 @@ export default function Post() {
             <Img id="1aBcaF9OTygggq61myhahb2wUccr4sT1y" alt="Interior render — Kitchen Decor, Amritsar" />
 
             <h2>What this kind of work actually costs</h2>
-            <p>For a single hero exterior at our standard pace: in the Indian range you would typically expect ₹15,000–₹40,000 per render and 5–10 business days; for international clients it sits in the $800–$3,000 band. The exact figure moves with site context, materials complexity, and how many revision rounds you want bundled in. The full ranges and what moves the price are in our <Link to="/blog/3d-rendering-cost">cost guide</Link>.</p>
+            <p>For a single hero exterior at our standard pace: in the Indian range you would typically expect ₹15,000–₹40,000 per render and 5–10 business days; for international clients it sits in the $800–$3,000 band. The exact figure moves with site context, materials complexity, and how many revision rounds you want bundled in. <Link to="/contact">Request a quote for your project</Link> to confirm the scope and price.</p>
 
             <h2>Want to see what your CAD becomes?</h2>
             <p>Send your CAD or SketchUp files on WhatsApp at +91 96467 24313 or email <a href="mailto:danish@slateconcepts.com">danish@slateconcepts.com</a>. We will turn around a quote within an hour, and you can browse the live <Link to="/portfolio">gallery</Link> in the meantime.</p>
